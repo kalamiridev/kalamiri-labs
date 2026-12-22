@@ -1,6 +1,6 @@
 {
     "name": "Stripe Checkout Invoices",
-    "version": "19.0.1.4.4",
+    "version": "19.0.1.4.5",
     "category": "Accounting/Accounting",
     "summary": "Issue, register as paid and send an invoice for every one-time Stripe Checkout payment",
     "description": """
