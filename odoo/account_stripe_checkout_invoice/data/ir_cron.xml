@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Started at once by every received event; runs every minute for the ones Stripe
+         could not be reached for. -->
+    <record id="ir_cron_stripe_event_process" model="ir.cron">
+        <field name="name">Stripe Checkout: invoice payments</field>
+        <field name="model_id" ref="model_stripe_event"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_stripe_process()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">minutes</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

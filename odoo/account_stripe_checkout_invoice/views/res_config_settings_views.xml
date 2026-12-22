@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_stripe_checkout" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.stripe.checkout</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='pay_invoice_online_setting_container']" position="inside">
+                <setting id="stripe_checkout_invoice" string="Stripe Checkout invoices"
+                         company_dependent="1" groups="base.group_system"
+                         help="Payments made through Stripe Checkout (in any application) are invoiced, paid and sent automatically. Keys, webhook, mode and payment journal: on the Stripe payment provider.">
+                    <div class="content-group">
+                        <div class="mt8">
+                            <button name="action_stripe_checkout_open_provider" type="object"
+                                    string="Stripe payment provider" class="btn-link" icon="oi-arrow-right"/>
+                        </div>
+                        <div class="row mt16">
+                            <label for="stripe_checkout_sale_journal_id" class="col-lg-4 o_light_label"/>
+                            <field name="stripe_checkout_sale_journal_id" options="{'no_create': True}"
+                                   placeholder="Default sales journal"/>
+                        </div>
+                        <div class="row mt8">
+                            <label for="stripe_checkout_user_id" class="col-lg-4 o_light_label"/>
+                            <field name="stripe_checkout_user_id" options="{'no_create': True}"/>
+                        </div>
+                        <div class="mt16">
+                            <button name="action_stripe_checkout_test_connection" type="object"
+                                    string="Test connection" class="btn btn-secondary"/>
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

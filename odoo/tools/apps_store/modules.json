@@ -22,5 +22,17 @@
       "Incoming eInvoices as vendor bills",
       "Archive of the signed XML and PDF"
     ]
+  },
+  "account_stripe_checkout_invoice": {
+    "title": "Stripe Checkout Invoices",
+    "subtitle": "Any localization · Odoo 19",
+    "glyph": "stripe_invoice",
+    "accent": "#8b9cf9",
+    "points": [
+      "Paid in Stripe Checkout, invoiced in Odoo",
+      "Exactly the amount the customer paid",
+      "Payment registered, invoice sent",
+      "Works with any app or website"
+    ]
   }
 }

@@ -1,0 +1,846 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_stripe_checkout_invoice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261015\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-16 19:28+0000\n"
+"PO-Revision-Date: 2026-10-16 19:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Activate the currency %s (Accounting > Configuration > Currencies)."
+msgstr "Aktivirajte valutu %s (Računovodstvo > Konfiguracija > Valute)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Already invoiced (event %s)."
+msgstr "Već fakturirano (događaj %s)."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__amount_total
+msgid "Amount"
+msgstr "Iznos"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__session_id
+msgid "Checkout Session"
+msgstr "Checkout sesija"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid "Choose the user the invoices are issued by."
+msgstr "Odaberite korisnika koji izdaje račune."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__client_reference
+msgid "Client reference"
+msgstr "Referenca klijenta"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model,name:account_stripe_checkout_invoice.model_res_company
+msgid "Companies"
+msgstr "Tvrtke"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__company_id
+msgid "Company"
+msgstr "Tvrtka"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid "Company %s has no Stripe payment provider."
+msgstr "Tvrtka %s nema pružatelja plaćanja Stripe."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Complete the Stripe payment provider (Accounting > Configuration > Payment "
+"Providers > Stripe) or the settings (Settings, section Stripe Checkout "
+"invoices) and process the event again."
+msgstr ""
+"Dopunite pružatelja plaćanja Stripe (Računovodstvo > Konfiguracija > "
+"Pružatelji plaćanja > Stripe) ili postavke (Postavke, odjeljak Računi za "
+"Stripe Checkout) i ponovno obradite događaj."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model,name:account_stripe_checkout_invoice.model_res_config_settings
+msgid "Config Settings"
+msgstr "Postavke"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid "Connection to Stripe successful (%s)."
+msgstr "Veza sa Stripeom je uspješna (%s)."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__create_uid
+msgid "Created by"
+msgstr "Kreirao"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Created from the Stripe Checkout payment %(session)s (%(payment)s)."
+msgstr "Izrađeno iz uplate preko Stripe Checkouta %(session)s (%(payment)s)."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__create_date
+msgid "Created on"
+msgstr "Kreirano"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__currency_id
+msgid "Currency"
+msgstr "Valuta"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__partner_id
+msgid "Customer"
+msgstr "Kupac"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__customer_email
+msgid "Customer e-mail"
+msgstr "E-pošta kupca"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.res_config_settings_view_form_stripe_checkout
+msgid "Default sales journal"
+msgstr "Zadani dnevnik prodaje"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_product_template__display_name
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_payment_provider__display_name
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_company__display_name
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__display_name
+msgid "Display Name"
+msgstr "Naziv za prikaz"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid "Enter the Secret Key on the Stripe payment provider."
+msgstr "Upišite tajni ključ (Secret Key) na pružatelju plaćanja Stripe."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid ""
+"Enter the Webhook Signing Secret (whsec_...) on the Stripe payment provider."
+msgstr ""
+"Upišite tajni ključ za potpis webhooka (Webhook Signing Secret, whsec_...) "
+"na pružatelju plaćanja Stripe."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields.selection,name:account_stripe_checkout_invoice.selection__stripe_event__state__error
+msgid "Error"
+msgstr "Greška"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_search
+msgid "Errors"
+msgstr "Greške"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__name
+msgid "Event ID"
+msgstr "ID događaja"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__event_time
+msgid "Event time"
+msgstr "Vrijeme događaja"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__event_type
+msgid "Event type"
+msgstr "Vrsta događaja"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_product_template__id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_payment_provider__id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_company__id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_config_settings__id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__invoice_id
+msgid "Invoice"
+msgstr "Račun"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_company__stripe_checkout_user_id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_config_settings__stripe_checkout_user_id
+msgid "Invoices issued by"
+msgstr "Račune izdaje"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_res_company__stripe_checkout_sale_journal_id
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_res_config_settings__stripe_checkout_sale_journal_id
+msgid ""
+"Journal of the invoices for Stripe payments. Empty: the default sales "
+"journal of the company."
+msgstr ""
+"Dnevnik računa za uplate preko Stripea. Prazno: zadani dnevnik prodaje "
+"tvrtke."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__write_uid
+msgid "Last Updated by"
+msgstr "Zadnji ažurirao"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__write_date
+msgid "Last Updated on"
+msgstr "Zadnje ažurirano"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__livemode
+msgid "Live mode"
+msgstr "Produkcijski način"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__message
+msgid "Message"
+msgstr "Poruka"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields.selection,name:account_stripe_checkout_invoice.selection__stripe_event__state__review
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_search
+msgid "Needs review"
+msgstr "Potreban pregled"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.actions.act_window,help:account_stripe_checkout_invoice.action_stripe_event
+msgid "No payments from Stripe Checkout yet"
+msgstr "Još nema uplata preko Stripe Checkouta"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"No product has these Stripe IDs: %s. Enter the Price ID or the Product ID in"
+" the field Stripe ID on the product (tab General Information) and process "
+"the event again."
+msgstr ""
+"Nijedan proizvod nema ove Stripe ID-jeve: %s. Upišite Price ID ili Product "
+"ID u polje Stripe ID na proizvodu (kartica Opći podaci) i ponovno obradite "
+"događaj."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Not paid yet (payment status: %s). A delayed payment (e.g. SEPA Direct "
+"Debit) is invoiced when Stripe reports that it succeeded."
+msgstr ""
+"Još nije plaćeno (stanje plaćanja: %s). Plaćanje s odgodom (npr. SEPA "
+"izravno terećenje) fakturira se kad Stripe javi da je uspjelo."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Not processed yet: %s It is tried again automatically."
+msgstr "Još nije obrađeno: %s Pokušava se ponovno automatski."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Nothing was paid (e.g. a 100 % discount): no invoice."
+msgstr "Ništa nije plaćeno (npr. popust 100 %): nema računa."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_stripe_event__livemode
+msgid "Off: the event comes from the Stripe test mode."
+msgstr "Isključeno: događaj je iz testnog načina Stripea."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Only one-time payments are invoiced (Checkout mode: %s)."
+msgstr "Fakturiraju se samo jednokratne uplate (način Checkouta: %s)."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model,name:account_stripe_checkout_invoice.model_payment_provider
+msgid "Payment Provider"
+msgstr "Pružatelj plaćanja"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__payment_intent_id
+msgid "PaymentIntent"
+msgstr "PaymentIntent"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.res_config_settings_view_form_stripe_checkout
+msgid ""
+"Payments made through Stripe Checkout (in any application) are invoiced, "
+"paid and sent automatically. Keys, webhook, mode and payment journal: on "
+"the Stripe payment provider."
+msgstr ""
+"Uplate preko Stripe Checkouta (u bilo kojoj aplikaciji) automatski se "
+"fakturiraju, evidentiraju i šalju. Ključevi, webhook, način rada i dnevnik "
+"plaćanja: na pružatelju plaćanja Stripe."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "Process"
+msgstr "Obradi"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "Process again"
+msgstr "Obradi ponovno"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields.selection,name:account_stripe_checkout_invoice.selection__stripe_event__state__done
+msgid "Processed"
+msgstr "Obrađen"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_stripe_event__reviewed
+msgid ""
+"Processed after a review although the customer is from another country or the "
+"payment was refunded."
+msgstr ""
+"Obrađeno nakon pregleda iako je kupac iz druge države ili je uplata vraćena."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model,name:account_stripe_checkout_invoice.model_product_template
+msgid "Product"
+msgstr "Proizvod"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Products with variants cannot be invoiced from Stripe: %s. Enter the Stripe "
+"ID on a product without variants and click Process again, or invoice the "
+"payment yourself and click Skip."
+msgstr ""
+"Proizvodi s varijantama ne mogu se fakturirati iz Stripea: %s. Upišite "
+"Stripe ID na proizvod bez varijanti i kliknite Obradi ponovno, ili sami "
+"fakturirajte uplatu i kliknite Preskoči."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__payload
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "Raw data"
+msgstr "Izvorni podaci"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields.selection,name:account_stripe_checkout_invoice.selection__stripe_event__state__received
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_list
+msgid "Received"
+msgstr "Primljen"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__reviewed
+msgid "Reviewed"
+msgstr "Pregledano"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Set the Payment Journal on the Stripe payment provider (Accounting > "
+"Configuration > Payment Providers > Stripe) and process the event again."
+msgstr ""
+"Odaberite dnevnik plaćanja (Payment Journal) na pružatelju plaćanja Stripe "
+"(Računovodstvo > Konfiguracija > Pružatelji plaćanja > Stripe) i ponovno "
+"obradite događaj."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid "Set the Payment Journal on the Stripe payment provider."
+msgstr ""
+"Odaberite dnevnik plaćanja (Payment Journal) na pružatelju plaćanja Stripe."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.actions.act_window,help:account_stripe_checkout_invoice.action_stripe_event
+msgid ""
+"Set up Stripe in Settings (Stripe Checkout invoices). Every payment then appears here\n"
+"                with its invoice."
+msgstr ""
+"Postavite Stripe u Postavkama (Računi za Stripe Checkout). Tada se ovdje\n"
+"                prikazuje svaka uplata s računom."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "Skip"
+msgstr "Preskoči"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields.selection,name:account_stripe_checkout_invoice.selection__stripe_event__state__skipped
+msgid "Skipped"
+msgstr "Preskočen"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Skipped by %(user)s. %(message)s"
+msgstr "Preskočio: %(user)s. %(message)s"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_stripe_event__state
+msgid "State"
+msgstr "Status"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_search
+msgid "Status"
+msgstr "Status"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.res_config_settings_view_form_stripe_checkout
+msgid "Stripe Checkout invoices"
+msgstr "Računi za Stripe Checkout"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.actions.server,name:account_stripe_checkout_invoice.ir_cron_stripe_event_process_ir_actions_server
+msgid "Stripe Checkout: invoice payments"
+msgstr "Stripe Checkout: fakturiranje uplata"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.actions.act_window,name:account_stripe_checkout_invoice.action_stripe_event
+#: model:ir.ui.menu,name:account_stripe_checkout_invoice.menu_stripe_event
+msgid "Stripe Events"
+msgstr "Stripe događaji"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_product_product__stripe_id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_product_template__stripe_id
+msgid "Stripe ID"
+msgstr "Stripe ID"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_product_product__stripe_id
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_product_template__stripe_id
+msgid ""
+"Stripe Price ID (price_...) or Product ID (prod_...) of this product. "
+"Invoices of Stripe Checkout payments get this product. A Product ID covers "
+"all prices of the product in Stripe (prices cannot be changed in Stripe: a "
+"new price gets a new ID)."
+msgstr ""
+"Price ID (price_...) ili Product ID (prod_...) ovog proizvoda u Stripeu. "
+"Računi za uplate preko Stripe Checkouta dobivaju ovaj proizvod. Product ID "
+"vrijedi za sve cijene proizvoda u Stripeu (cijena se u Stripeu ne može "
+"promijeniti: nova cijena dobiva novi ID)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/payment_provider.py:0
+msgid ""
+"Stripe answered with an error: %s Check that the keys of the Stripe payment "
+"provider (Accounting > Configuration > Payment Providers > Stripe) are from "
+"the same Stripe account and mode as the webhook, then try again."
+msgstr ""
+"Stripe je odgovorio greškom: %s Provjerite jesu li ključevi pružatelja "
+"plaćanja Stripe (Računovodstvo > Konfiguracija > Pružatelji plaćanja > "
+"Stripe) iz istog Stripe računa i načina rada (testni / produkcijski) kao "
+"webhook, pa pokušajte ponovno."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "Stripe customer"
+msgstr "Kupac iz Stripea"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/payment_provider.py:0
+msgid ""
+"Stripe did not accept the Secret Key of the Stripe payment provider: %s "
+"Check the key (Accounting > Configuration > Payment Providers > Stripe)."
+msgstr ""
+"Stripe nije prihvatio tajni ključ (Secret Key) pružatelja plaćanja Stripe: "
+"%s Provjerite ključ (Računovodstvo > Konfiguracija > Pružatelji plaćanja > "
+"Stripe)."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model,name:account_stripe_checkout_invoice.model_stripe_event
+msgid "Stripe event"
+msgstr "Stripe događaj"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"Stripe has no webhook endpoint ending with %(path)s (in this mode of "
+"Stripe). In Stripe (Developers > Webhooks) change the URL of the endpoint to"
+" https://<address of this Odoo>%(path)s, or add one, with the events "
+"%(events)s."
+msgstr ""
+"Stripe nema webhook (endpoint) čija adresa završava s %(path)s (u ovom "
+"načinu rada Stripea). U Stripeu (Developers > Webhooks) promijenite adresu "
+"endpointa u https://<adresa ovog Odoo-a>%(path)s ili dodajte novi, s "
+"događajima %(events)s."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/payment_provider.py:0
+msgid "Stripe is not available now: %s"
+msgstr "Stripe trenutno nije dostupan: %s"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.res_config_settings_view_form_stripe_checkout
+msgid "Stripe payment provider"
+msgstr "Pružatelj plaćanja Stripe"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"Stripe payment provider: Accounting > Configuration > Payment Providers > "
+"Stripe."
+msgstr ""
+"Pružatelj plaćanja Stripe: Računovodstvo > Konfiguracija > Pružatelji "
+"plaćanja > Stripe."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Stripe prices include taxes, but these taxes are not included in the price: "
+"%(taxes)s (products %(products)s). Set Included in Price to Tax Included on "
+"the tax (Accounting > Configuration > Taxes), or put a tax included in the "
+"price on the product."
+msgstr ""
+"Cijene u Stripeu uključuju porez, ali ovi porezi nisu uključeni u cijenu: "
+"%(taxes)s (proizvodi %(products)s). Na porezu u polju Uključeno u cijenu "
+"odaberite Porez uključen (Računovodstvo > Konfiguracija > Porezi) ili na "
+"proizvod stavite porez uključen u cijenu."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_company__stripe_checkout_sale_journal_id
+#: model:ir.model.fields,field_description:account_stripe_checkout_invoice.field_res_config_settings__stripe_checkout_sale_journal_id
+msgid "Stripe sales journal"
+msgstr "Dnevnik prodaje za Stripe"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.res_config_settings_view_form_stripe_checkout
+msgid "Test connection"
+msgstr "Provjeri vezu"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_search
+msgid "Test mode"
+msgstr "Testni način"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "Test mode: this event comes from the Stripe test mode."
+msgstr "Testni način: ovaj događaj je iz testnog načina Stripea."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"The Checkout Session has no line items, so there is nothing to invoice. "
+"Invoice the payment yourself and click Skip."
+msgstr ""
+"Checkout sesija nema stavki, pa nema što fakturirati. Sami fakturirajte "
+"uplatu i kliknite Preskoči."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"The Secret Key is a Stripe %(key_mode)s key, but the Stripe payment provider"
+" is in %(provider_mode)s. Set the provider State to Test Mode for test keys "
+"and to Enabled for live keys."
+msgstr ""
+"Secret Key je ključ za %(key_mode)s Stripea, a pružatelj plaćanja Stripe u "
+"Odoo-u postavljen je na %(provider_mode)s. Na pružatelju postavite Status na"
+" Testni način rada za testne ključeve, a na Omogućeno za produkcijske."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/payment_provider.py:0
+msgid ""
+"The Secret Key of the Stripe payment provider has no permission for this: "
+"%s Enter the secret key (sk_...) of the Stripe account (Accounting > "
+"Configuration > Payment Providers > Stripe)."
+msgstr ""
+"Tajni ključ (Secret Key) pružatelja plaćanja Stripe nema dozvolu za ovo: %s "
+"Upišite tajni ključ (sk_...) Stripe računa (Računovodstvo > Konfiguracija > "
+"Pružatelji plaćanja > Stripe)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/product_template.py:0
+msgid "The Stripe ID %(stripe_id)s is already on product %(product)s."
+msgstr "Stripe ID %(stripe_id)s već je na proizvodu %(product)s."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/product_template.py:0
+msgid ""
+"The Stripe ID of %s must be a Price ID (price_...) or a Product ID "
+"(prod_...)."
+msgstr ""
+"Stripe ID proizvoda %s mora biti Price ID (price_...) ili Product ID "
+"(prod_...)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid ""
+"The Stripe payment provider is disabled: set it to Enabled or Test Mode."
+msgstr ""
+"Pružatelj plaćanja Stripe je onemogućen: postavite ga na Omogućeno ili "
+"Testni način."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"The customer is from %(country)s. Check the VAT rules for this sale (e.g. EU"
+" OSS), then click Process to invoice it with the taxes of the products, or "
+"invoice it yourself and click Skip."
+msgstr ""
+"Kupac je iz države %(country)s. Provjerite pravila PDV-a za ovu prodaju "
+"(npr. EU OSS), pa kliknite Obradi da se fakturira s porezima s proizvoda, "
+"ili je fakturirajte sami i kliknite Preskoči."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"The invoice %(invoice)s was created and paid, but not sent: %(error)s "
+"Correct the cause and process the event again to send it."
+msgstr ""
+"Račun %(invoice)s je izrađen i plaćen, ali nije poslan: %(error)s Uklonite "
+"uzrok i ponovno obradite događaj da se pošalje."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"The invoice total %(invoice)s is not the amount paid in Stripe %(paid)s. "
+"Shipping costs and taxes calculated by Stripe are not supported. Check the "
+"prices and taxes, or invoice the payment yourself and skip the event."
+msgstr ""
+"Ukupni iznos računa %(invoice)s nije iznos plaćen u Stripeu %(paid)s. "
+"Troškovi dostave i porez koji računa Stripe nisu podržani. Provjerite cijene"
+" i poreze, ili sami fakturirajte uplatu i preskočite događaj."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_res_company__stripe_checkout_user_id
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_res_config_settings__stripe_checkout_user_id
+msgid ""
+"The invoices are created, confirmed and sent in the name of this user "
+"(salesperson, sender of the e-mail; operator where fiscalization needs one)."
+msgstr ""
+"Računi se izrađuju, potvrđuju i šalju u ime ovog korisnika (prodavač, "
+"pošiljatelj e-pošte; operater kod fiskalizacije)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"The last event received from Stripe is from %(event_mode)s, but the Stripe "
+"payment provider is in %(provider_mode)s. Use the keys and the webhook of "
+"the same mode."
+msgstr ""
+"Zadnji događaj primljen iz Stripea: %(event_mode)s; pružatelj plaćanja "
+"Stripe: %(provider_mode)s. Koristite ključeve i webhook istog načina rada."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_form
+msgid "The payment will not be invoiced from this event. Continue?"
+msgstr "Uplata se neće fakturirati iz ovog događaja. Nastaviti?"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_company.py:0
+msgid ""
+"The user %(user)s the invoices are issued by is archived or has no access to"
+" company %(company)s."
+msgstr ""
+"Korisnik %(user)s koji izdaje račune je arhiviran ili nema pristup tvrtki "
+"%(company)s."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid "The webhook URL %(url)s answered with HTTP %(code)s."
+msgstr "Adresa webhooka %(url)s odgovorila je s HTTP %(code)s."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid "The webhook URL %(url)s cannot be reached: %(error)s"
+msgstr "Adresa webhooka %(url)s nije dostupna: %(error)s"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"The webhook URL %s does not lead to this database (HTTP 404): the server "
+"does not know which database to use, or the module is not installed there. "
+"See the README of the module, section Database."
+msgstr ""
+"Adresa webhooka %s ne vodi u ovu bazu (HTTP 404): poslužitelj ne zna koju "
+"bazu koristiti ili modul ondje nije instaliran. Pogledajte README modula, "
+"odjeljak Baza podataka."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"The webhook URL %s leads to an Odoo that does not know the Webhook Signing "
+"Secret of this Stripe payment provider: the URL leads to another database "
+"(see the README of the module, section Database)."
+msgstr ""
+"Adresa webhooka %s vodi u Odoo koji ne zna tajni ključ za potpis webhooka "
+"(Webhook Signing Secret) ovog pružatelja plaćanja Stripe: adresa vodi u "
+"drugu bazu (pogledajte README modula, odjeljak Baza podataka)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid "The webhook URL %s leads to this database."
+msgstr "Adresa webhooka %s vodi u ovu bazu."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"The webhook endpoint in Stripe does not send the events %s. Add them to the "
+"endpoint in Stripe (Developers > Webhooks)."
+msgstr ""
+"Webhook (endpoint) u Stripeu ne šalje događaje %s. Dodajte ih tom webhooku "
+"u Stripeu (Developers > Webhooks)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid "The webhook endpoints could not be read from Stripe: %s"
+msgstr "Webhookovi (endpoints) se ne mogu pročitati iz Stripea: %s"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+msgid ""
+"There is no Stripe payment provider. Create it in Accounting > "
+"Configuration > Payment Providers."
+msgstr ""
+"Ne postoji pružatelj plaćanja Stripe. Napravite ga u Računovodstvo > "
+"Konfiguracija > Pružatelji plaćanja."
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.constraint,message:account_stripe_checkout_invoice.constraint_stripe_event_name_unique
+msgid "This Stripe event has already been received."
+msgstr "Ovaj Stripe događaj je već primljen."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"This event comes from the Stripe %(event_mode)s, but the Stripe payment "
+"provider is in %(provider_mode)s. Use the keys and the webhook signing "
+"secret of the same mode on the provider (Accounting > Configuration > "
+"Payment Providers > Stripe; Enabled = live mode), then process the event "
+"again or skip it."
+msgstr ""
+"Ovaj događaj iz Stripea: %(event_mode)s; pružatelj plaćanja Stripe: "
+"%(provider_mode)s. Na pružatelju koristite ključeve i tajni ključ webhooka "
+"istog načina rada (Računovodstvo > Konfiguracija > Pružatelji plaćanja > "
+"Stripe; Omogućeno = produkcijski način), pa ponovno obradite ili preskočite "
+"događaj."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_list
+msgid "Total"
+msgstr "Ukupno"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid ""
+"Unexpected error (%s). Click Process again; if the error stays, invoice the "
+"payment yourself and click Skip (the details are in the server log)."
+msgstr ""
+"Neočekivana greška (%s). Kliknite Obradi ponovno; ako greška ostane, sami "
+"fakturirajte uplatu i kliknite Preskoči (pojedinosti su u zapisniku "
+"poslužitelja)."
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.stripe_event_view_search
+msgid "Waiting"
+msgstr "Čeka obradu"
+
+#. module: account_stripe_checkout_invoice
+#: model:ir.model.fields,help:account_stripe_checkout_invoice.field_stripe_event__client_reference
+msgid ""
+"client_reference_id of the Checkout Session: the customer's ID in the "
+"application that started the payment."
+msgstr ""
+"client_reference_id Checkout sesije: ID kupca u aplikaciji u kojoj je "
+"pokrenuto plaćanje."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "live mode"
+msgstr "produkcijski način"
+
+#. module: account_stripe_checkout_invoice
+#: model_terms:ir.ui.view,arch_db:account_stripe_checkout_invoice.product_template_form_view_stripe_checkout
+msgid "price_... or prod_..."
+msgstr "price_... ili prod_..."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/res_config_settings.py:0
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "test mode"
+msgstr "testni način"
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "%(refunded)s of this payment was already refunded in Stripe. Click Skip if there is nothing to invoice, or Process to invoice the whole payment (then issue a credit note for the refund)."
+msgstr "U Stripeu je već vraćeno %(refunded)s ove uplate. Kliknite Preskoči ako nema što fakturirati ili Obradi da se fakturira cijela uplata (zatim za povrat izdajte odobrenje)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "The invoice %(invoice)s was created and paid, but not sent: customer %(customer)s has no e-mail address. Enter it and process the event again to send the invoice."
+msgstr "Račun %(invoice)s je izrađen i plaćen, ali nije poslan: kupac %(customer)s nema adresu e-pošte. Upišite je i ponovno obradite događaj da se račun pošalje."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "The invoice %(invoice)s was created and paid, but not sent: unexpected error (%(error)s). Click Process again; if the error stays, send the invoice yourself and click Skip (the details are in the server log)."
+msgstr "Račun %(invoice)s je izrađen i plaćen, ali nije poslan: neočekivana greška (%(error)s). Kliknite Obradi ponovno; ako greška ostane, sami pošaljite račun i kliknite Preskoči (pojedinosti su u zapisniku poslužitelja)."
+
+#. module: account_stripe_checkout_invoice
+#. odoo-python
+#: code:addons/account_stripe_checkout_invoice/models/stripe_event.py:0
+msgid "the same data was being changed at that moment."
+msgstr "u tom su se trenutku mijenjali isti podaci."

@@ -1,0 +1,89 @@
+<section class="container py-4" style="max-width: 1000px;">
+  <div class="text-center mb-4">
+    <h1 style="color:#0b121a;">Stripe Checkout Invoices</h1>
+    <h4 class="text-muted">Any localization &middot; Odoo 19</h4>
+    <p class="mt-3">
+      A customer pays through Stripe Checkout in your app or on your website, and Odoo issues the invoice, registers the
+      payment and sends the invoice to the customer. The app does not need to know anything about Odoo: Stripe notifies
+      Odoo directly (webhook).
+    </p>
+  </div>
+
+  <div class="alert alert-info">
+    <strong>Hrvatski:</strong> automatski ra&#269;un za svaku jednokratnu uplatu preko Stripe Checkouta. Odoo izradi i
+    potvrdi ra&#269;un, evidentira uplatu i po&scaron;alje ra&#269;un kupcu. Radi s bilo kojom lokalizacijom; u Hrvatskoj
+    ra&#269;un fiskalizira modul za fiskalizaciju koji ste instalirali. Su&#269;elje je prevedeno na hrvatski, a upute su
+    u README-u modula.
+  </div>
+
+  <h2 class="mt-5">What it does</h2>
+  <ul>
+    <li><strong>Invoice from the payment</strong>: customer, products, discounts and taxes, for exactly the amount paid.
+      If the amounts do not match, nothing is posted.</li>
+    <li><strong>Payment registered</strong> in the payment journal of your Stripe provider, so the invoice is paid at once.</li>
+    <li><strong>Sent the standard way</strong>: by e-mail, or by the eInvoicing method set for the customer.</li>
+    <li><strong>One payment, one invoice</strong>: Stripe may send the same event several times; it is stored once and
+      signatures are checked.</li>
+    <li><strong>Clear errors</strong>: every payment that was not invoiced says why and what to do. Fix it and click
+      <em>Process again</em>.</li>
+    <li><strong>Nothing automatic when it should not be</strong>: customers from other countries and payments already
+      refunded wait for your review.</li>
+    <li><strong>One Stripe setup</strong>: keys, webhook secret, test or live mode and journal are on the standard Odoo
+      Stripe payment provider.</li>
+  </ul>
+
+  <h2 class="mt-5">All payments in one list</h2>
+  <p>Customers &rarr; Stripe Events: what was invoiced, what waits for you and why.</p>
+  <img src="screenshot_events.png" class="img-fluid border rounded shadow-sm" alt="List of Stripe events with their invoices and messages"/>
+
+  <h2 class="mt-5">The invoice</h2>
+  <p>Posted, paid and sent, with the products linked to your Stripe prices.</p>
+  <img src="screenshot_invoice.png" class="img-fluid border rounded shadow-sm" alt="Paid invoice issued from a Stripe Checkout payment"/>
+
+  <h2 class="mt-5">When something is missing</h2>
+  <p>No invoice is issued until you correct it.</p>
+  <img src="screenshot_error.png" class="img-fluid border rounded shadow-sm" alt="Stripe event with an error that says what to correct"/>
+
+  <h2 class="mt-5">Setup</h2>
+  <ol>
+    <li><strong>Stripe payment provider</strong> in Odoo: enter the keys, choose Test Mode or Enabled and the payment
+      journal.</li>
+    <li><strong>Webhook</strong> in Stripe: address <code>https://your-odoo/payment/stripe/webhook</code>, payload style
+      <em>Snapshot</em>, events <code>checkout.session.completed</code> and
+      <code>checkout.session.async_payment_succeeded</code>. Copy its signing secret to the provider.</li>
+    <li><strong>Products</strong>: enter the Stripe Price ID or Product ID on the product, with a tax included in the
+      price.</li>
+    <li><strong>Settings &rarr; Invoicing (Accounting) &rarr; Stripe Checkout invoices</strong>: choose who issues the
+      invoices and click <em>Test connection</em>. It tells you what is still missing.</li>
+  </ol>
+  <img src="screenshot_product.png" class="img-fluid border rounded shadow-sm mb-4" alt="Stripe ID on a product"/>
+  <img src="screenshot_settings.png" class="img-fluid border rounded shadow-sm" alt="Settings of Stripe Checkout invoices"/>
+
+  <h2 class="mt-5">What you need</h2>
+  <ul>
+    <li>A Stripe account and an Odoo that Stripe can reach over HTTPS.</li>
+    <li>Checkout sessions that use prices saved in Stripe (Price ID), not prices made up at checkout
+      (<code>price_data</code>).</li>
+    <li>For invoices to companies: tax ID and billing address collection switched on in Checkout.</li>
+  </ul>
+
+  <h2 class="mt-5">Tested, and not included</h2>
+  <ul>
+    <li>Confirmed on a running Odoo 19 Community with Stripe test (sandbox) payments: webhook, invoice, registered payment
+      and e-mail to a private customer, with Croatian Fiscalization 1.0 in the test environment of the Tax
+      Authority; invoice and registered payment for a company.</li>
+    <li>Not yet confirmed: live (real money) payments, and the delivery of an eInvoice to a company through an
+      eInvoicing module.</li>
+    <li>Covered by automated tests only: delayed payment methods (e.g. SEPA Direct Debit), discounts, foreign customers,
+      refunded payments, other currencies, several companies and repeated events.</li>
+    <li>Not tested: Odoo Enterprise.</li>
+    <li>Not included: refunds and credit notes, subscriptions, Stripe Tax, shipping costs, product variants, Stripe fees
+      and payouts.</li>
+  </ul>
+
+  <hr class="mt-5"/>
+  <p class="text-muted small">
+    By <a href="https://kalamiri.hr">Kalamiri d.o.o.</a> &middot; Support: <a href="mailto:info@kalamiri.com">info@kalamiri.com</a> &middot;
+    License AGPL-3. Not affiliated with Odoo S.A. or Stripe.
+  </p>
+</section>

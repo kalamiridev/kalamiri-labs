@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stripe_event_account_user,Stripe event accounting user,model_stripe_event,account.group_account_invoice,1,1,0,0
+access_stripe_event_account_readonly,Stripe event accounting readonly,model_stripe_event,account.group_account_readonly,1,0,0,0
+access_stripe_event_system,Stripe event administrator,model_stripe_event,base.group_system,1,1,0,1
