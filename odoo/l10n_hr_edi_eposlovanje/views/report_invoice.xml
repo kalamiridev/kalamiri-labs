@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--
+        Croatian fiscal data of an issued invoice (Fiscalization 2.0).
+
+        The standard invoice report gets the fiscal number automatically below.
+        A custom invoice report that does not inherit account.report_invoice_document
+        includes all fiscal data with one line (variable "o" is the invoice):
+
+            <t t-call="l10n_hr_edi_eposlovanje.report_invoice_fiscal_data"/>
+    -->
+    <template id="report_invoice_fiscal_data">
+        <div name="eposlovanje_fiscal_data"
+             t-if="o.company_id.country_code == 'HR' and o.l10n_hr_fiscalization_number">
+            <div>
+                <strong>Fiscal invoice number:</strong>
+                <span t-field="o.l10n_hr_fiscalization_number"/>
+            </div>
+            <div t-if="o.l10n_hr_invoice_sending_time">
+                <strong>Date and time of issue:</strong>
+                <span t-field="o.l10n_hr_invoice_sending_time"
+                      t-options="{'widget': 'datetime', 'tz_name': 'Europe/Zagreb', 'format': 'dd.MM.yyyy. HH:mm:ss'}"/>
+            </div>
+            <div t-if="o.company_id.city">
+                <strong>Place of issue:</strong>
+                <span t-field="o.company_id.city"/>
+            </div>
+            <div t-if="o.l10n_hr_operator_name">
+                <strong>Operator:</strong>
+                <span t-field="o.l10n_hr_operator_name"/>
+                <t t-if="o.l10n_hr_operator_oib">(OIB <span t-field="o.l10n_hr_operator_oib"/>)</t>
+            </div>
+            <div t-if="o.l10n_hr_payment_method_type">
+                <strong>Payment method:</strong>
+                <span t-field="o.l10n_hr_payment_method_type"/>
+            </div>
+        </div>
+    </template>
+
+    <!-- Standard invoice report: l10n_hr_edi already prints time, place and operator. -->
+    <template id="report_invoice_document_eposlovanje" inherit_id="account.report_invoice_document">
+        <!-- The issue time in Croatian time, as in the eInvoice XML (HR-BR-2): without it a PDF
+             rendered in the background (batch sending, no user time zone) shows UTC. -->
+        <xpath expr="//div[@name='l10n_hr_invoicing_extra_data']/span[@t-field='o.l10n_hr_invoice_sending_time']" position="attributes">
+            <attribute name="t-options">{'widget': 'datetime', 'tz_name': 'Europe/Zagreb'}</attribute>
+        </xpath>
+        <xpath expr="//div[@name='l10n_hr_invoicing_extra_data']" position="inside">
+            <t t-if="o.l10n_hr_fiscalization_number">
+                <br/>
+                <strong>Fiscal Invoice Number</strong> <br/>
+                <span t-field="o.l10n_hr_fiscalization_number"/>
+            </t>
+        </xpath>
+    </template>
+
+</odoo>

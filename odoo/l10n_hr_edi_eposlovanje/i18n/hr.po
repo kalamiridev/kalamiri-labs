@@ -1,0 +1,1308 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_hr_edi_eposlovanje
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-18 13:42+0000\n"
+"PO-Revision-Date: 2026-10-18 13:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "%(title)s refreshed. New: %(created)s, updated: %(updated)s."
+msgstr "%(title)s osvježeni. Novi: %(created)s, ažurirani: %(updated)s."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid ""
+"%s\n"
+"ePoslovanje may have received the invoice anyway. Send it again later: Odoo first checks ePoslovanje and links the invoice found there instead of sending it twice."
+msgstr ""
+"%s\n"
+"ePoslovanje je možda ipak zaprimio račun. Pošaljite ga ponovno malo kasnije: Odoo najprije provjerava ePoslovanje i povezuje račun koji tamo pronađe umjesto da ga pošalje dvaput."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "(OIB"
+msgstr "(OIB"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_document_eposlovanje
+msgid ""
+"<br/>\n"
+"                <strong>Fiscal Invoice Number</strong> <br/>"
+msgstr ""
+"<br/>\n"
+"                <strong>Fiskalni broj računa</strong> <br/>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "<strong>Date and time of issue:</strong>"
+msgstr "<strong>Datum i vrijeme izdavanja:</strong>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "<strong>Fiscal invoice number:</strong>"
+msgstr "<strong>Fiskalni broj računa:</strong>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "<strong>Operator:</strong>"
+msgstr "<strong>Operater:</strong>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "<strong>Payment method:</strong>"
+msgstr "<strong>Način plaćanja:</strong>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.report_invoice_fiscal_data
+msgid "<strong>Place of issue:</strong>"
+msgstr "<strong>Mjesto izdavanja:</strong>"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_partner__eposlovanje_ams_checked_on model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_users__eposlovanje_ams_checked_on
+msgid "AMS Checked On"
+msgstr "Zadnja provjera AMS-a"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Accepted"
+msgstr "Prihvaćen"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_account_move_send
+msgid "Account Move Send"
+msgstr "Slanje knjiženja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_needaction
+msgid "Action Needed"
+msgstr "Potrebna akcija"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__amount
+msgid "Amount"
+msgstr "Iznos"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Amount: %s"
+msgstr "Iznos: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__archived
+msgid "Archive downloaded"
+msgstr "Arhiva preuzeta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Attach the signed XML and the PDF visualization of the eInvoice from ePoslovanje. Done automatically at synchronization."
+msgstr "Priloži potpisani XML i PDF vizualizaciju eRačuna iz ePoslovanja. Radi se automatski pri sinkronizaciji."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_attachment_count
+msgid "Attachment Count"
+msgstr "Broj privitaka"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_config_settings.py:0
+msgid "Automatic fiscalization in ePoslovanje is off (outgoing: %(out)s, incoming: %(inc)s). Odoo then requests the fiscalization itself at synchronization, outgoing eInvoices only once they are delivered. To have every eInvoice fiscalized right away, log in to ePoslovanje.hr, turn on automatic fiscalization of outgoing and incoming invoices in the settings of your account, then click Test connection again."
+msgstr "Automatska fiskalizacija u ePoslovanju je isključena (izlazni: %(out)s, ulazni: %(inc)s). Odoo tada sam traži fiskalizaciju pri sinkronizaciji, izlazne eRačune tek kad su dostavljeni. Da bi svaki eRačun bio fiskaliziran odmah, prijavite se na ePoslovanje.hr, u postavkama svog računa uključite automatsku fiskalizaciju izlaznih i ulaznih računa, zatim ponovno kliknite Provjeri vezu."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Automatic fiscalization is off in ePoslovanje: fiscalization was requested."
+msgstr "Automatska fiskalizacija u ePoslovanju je isključena: zatražena je fiskalizacija."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_bookkeeping model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_bookkeeping model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__eposlovanje_bookkeeping model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_bookkeeping model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_bookkeeping
+msgid "Bookkeeping"
+msgstr "Knjigovodstvo"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_partner.py:0
+msgid ""
+"Business units (enter the code in 'Business Unit Code'):\n"
+"%s"
+msgstr ""
+"Poslovne jedinice (šifru upišite u polje 'Šifra poslovne jedinice'):\n"
+"%s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_account_edi_xml_ubl_hr
+msgid "CIUS HR"
+msgstr "CIUS HR"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_reject_wizard_form
+msgid "Cancel"
+msgstr "Odustani"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_account_edi_common
+msgid "Common functions for EDI documents: generate the data, the constraints, etc"
+msgstr "Zajedničke funkcije za EDI dokumente: generiranje podataka, ograničenja itd."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_res_company
+msgid "Companies"
+msgstr "Tvrtke"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__company_id
+msgid "Company"
+msgstr "Tvrtka"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfiguracijske postavke"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_config_settings.py:0
+msgid "Connection successful."
+msgstr "Veza je uspješno uspostavljena."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Create vendor bill"
+msgstr "Kreiraj račun dobavljača"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_list
+msgid "Create vendor bills"
+msgstr "Kreiraj račune dobavljača"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__create_uid model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__create_uid
+msgid "Created by"
+msgstr "Kreirao"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__create_date model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__create_date
+msgid "Created on"
+msgstr "Kreirano"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__currency
+msgid "Currency"
+msgstr "Valuta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__customer_name model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Customer"
+msgstr "Kupac"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Customer %(partner)s has no valid Croatian OIB (Tax ID: %(vat)s). On the customer, enter the OIB in Tax ID as HR followed by 11 digits (e.g. HR12345678903) and set the contact type to Company, then send the invoice again."
+msgstr "Kupac %(partner)s nema ispravan hrvatski OIB (porezni broj: %(vat)s). Na kupcu upišite OIB u Porezni broj kao HR i 11 znamenki (npr. HR12345678903) i postavite vrstu kontakta Tvrtka, zatim ponovno pošaljite račun."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Customer (OIB %(oib)s) is not registered for eInvoices: the invoice was fiscalized without an eInvoice (IR). Tax Authority request ID: %(rid)s. %(msg)s"
+msgstr "Kupac (OIB %(oib)s) nije u sustavu eRačuna: račun je fiskaliziran bez eRačuna (IR). ID zahtjeva Porezne uprave: %(rid)s. %(msg)s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__customer_vat
+msgid "Customer OIB"
+msgstr "OIB kupca"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Deliver the invoice to the customer yourself (e.g. by e-mail)."
+msgstr "Račun dostavite kupcu sami (npr. e-poštom)."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Details"
+msgstr "Detalji"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__direction
+msgid "Direction"
+msgstr "Smjer"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_edi_common__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_edi_xml_ubl_hr__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move_send__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_l10n_hr_edi_addendum__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_partner__display_name model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_uom_uom__display_name
+msgid "Display Name"
+msgstr "Naziv za prikaz"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Document"
+msgstr "Dokument"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__document_id
+msgid "Document Number"
+msgstr "Broj dokumenta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__document_type
+msgid "Document Type"
+msgstr "Vrsta dokumenta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Download archive"
+msgstr "Preuzmi arhivu"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "Download signed eInvoice"
+msgstr "Preuzmi potpisani eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_l10n_hr_edi_addendum
+msgid "EDI and fiscalization information for Croatian electronic invoicing"
+msgstr "Podaci o eRačunu i fiskalizaciji (Hrvatska)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_embed_pdf model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_embed_pdf
+msgid "Embed invoice PDF in the eInvoice"
+msgstr "Priloži PDF računa u eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__ereporting_status__error model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__fiscalized__error
+msgid "Error"
+msgstr "Greška"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_company__eposlovanje_bookkeeping__external
+msgid "External bookkeeping"
+msgstr "Vanjsko knjigovodstvo"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_bookkeeping model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_bookkeeping model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__eposlovanje_bookkeeping model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_bookkeeping model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_bookkeeping
+msgid "Internal: every incoming eInvoice becomes a draft vendor bill and payments of fiscalized invoices are reported to the Tax Authority once a day (also manually with Report payment). External: an accounting service processes incoming invoices and reports payments and rejections; these actions are disabled in Odoo so nothing is reported twice."
+msgstr "Interno: svaki ulazni eRačun postaje nacrt računa dobavljača, a naplata fiskaliziranih računa prijavljuje se Poreznoj upravi jednom dnevno (i ručno gumbom Prijavi naplatu). Vanjsko: knjigovodstveni servis obrađuje ulazne račune i prijavljuje naplatu i odbijanja; te su radnje u Odoo-u onemogućene, kako se ništa ne bi prijavilo dvaput."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__fiscalization_reference
+msgid "Fiscalization Reference"
+msgstr "Referenca fiskalizacije"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_search
+msgid "Fiscalization error"
+msgstr "Greška fiskalizacije"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Fiscalization requested again in ePoslovanje."
+msgstr "Fiskalizacija ponovno zatražena u ePoslovanju."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__fiscalized
+msgid "Fiscalized"
+msgstr "Fiskaliziran"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__account_move__eposlovanje_state__reported
+msgid "Fiscalized without eInvoice (IR)"
+msgstr "Fiskaliziran bez eRačuna (IR)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_follower_ids
+msgid "Followers"
+msgstr "Pratitelji"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pratitelji (partneri)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__has_message
+msgid "Has Message"
+msgstr "Ima poruku"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_edi_common__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_edi_xml_ubl_hr__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move_send__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_l10n_hr_edi_addendum__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_partner__id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_uom_uom__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Ako je označeno, nove poruke zahtijevaju vašu pažnju."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_error model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Ako je označeno, neke poruke imaju grešku u isporuci."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__direction__incoming
+msgid "Incoming"
+msgstr "Ulazni"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Incoming documents"
+msgstr "Ulazni dokumenti"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.actions.act_window,name:l10n_hr_edi_eposlovanje.action_eposlovanje_incoming model:ir.ui.menu,name:l10n_hr_edi_eposlovanje.menu_eposlovanje_incoming
+msgid "Incoming eInvoices"
+msgstr "Ulazni eRačuni"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Incoming invoices are processed by the external bookkeeping service (Settings > Accounting > ePoslovanje > Bookkeeping)."
+msgstr "Ulazne račune obrađuje vanjsko knjigovodstvo (Postavke > Računovodstvo > ePoslovanje > Knjigovodstvo)."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_company__eposlovanje_bookkeeping__internal
+msgid "Internal (in Odoo)"
+msgstr "Interno (u Odoo-u)"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Invoice %s was already fiscalized without an eInvoice (IR) through ePoslovanje, probably in an earlier attempt whose answer was lost. It was not reported again."
+msgstr "Račun %s već je fiskaliziran bez eRačuna (IR) putem ePoslovanja, vjerojatno u ranijem pokušaju čiji se odgovor izgubio. Nije ponovno prijavljen."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_partner__invoice_sending_method model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_users__invoice_sending_method
+msgid "Invoice sending"
+msgstr "Slanje računa"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_is_follower
+msgid "Is Follower"
+msgstr "Je pratitelj"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__issued_on
+msgid "Issue Date"
+msgstr "Datum izdavanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__issued_on_display
+msgid "Issued On"
+msgstr "Izdano"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_account_move
+msgid "Journal Entry"
+msgstr "Temeljnica"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_last_incoming_sync
+msgid "Last Incoming Sync"
+msgstr "Zadnja sinkronizacija ulaznih"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_last_outgoing_sync
+msgid "Last Outgoing Sync"
+msgstr "Zadnja sinkronizacija izlaznih"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__write_uid model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Zadnji ažurirao"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__write_date model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__write_date
+msgid "Last Updated on"
+msgstr "Zadnje ažurirano"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__archive_attempt
+msgid "Last archive attempt"
+msgstr "Zadnji pokušaj preuzimanja arhive"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Glavni prilog"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_error
+msgid "Message Delivery error"
+msgstr "Greška u isporuci poruke"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_ids
+msgid "Messages"
+msgstr "Poruke"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__modified_on_display
+msgid "Modified"
+msgstr "Izmijenjeno"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__modified_on
+msgid "Modified On"
+msgstr "Datum izmjene"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__rejection_type__n
+msgid "N"
+msgstr "N - ne utječe na obračun poreza"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_reject_wizard__rejection_type__n
+msgid "N - Data mismatch not affecting tax calculation"
+msgstr "N - Neusklađenost podataka koja ne utječe na obračun poreza"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__fiscalized__no
+msgid "No"
+msgstr "Ne"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__ereporting_status__none
+msgid "No data"
+msgstr "Nema podataka"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_partner__eposlovanje_ams_status__no
+msgid "Not registered"
+msgstr "Nije u sustavu"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move_send.py:0
+msgid "Not registered for eInvoices (%s): the invoice will be fiscalized without an eInvoice (IR). Also select e-mail to deliver it to the customer."
+msgstr "Nije u sustavu eRačuna (%s): račun će se fiskalizirati bez eRačuna (IR). Označite i e-poštu kako bi ga kupac primio."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Not synchronized: %s (they are retried at the next refresh; details in the server log)."
+msgstr "Nije sinkronizirano: %s (pokušat će se ponovno pri sljedećem osvježavanju; detalji su u logu poslužitelja)."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Note"
+msgstr "Napomena"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Broj akcija"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_error_counter
+msgid "Number of errors"
+msgstr "Broj grešaka"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Broj poruka koje zahtijevaju akciju"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Broj poruka s greškom u isporuci"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__rejection_type__o
+msgid "O"
+msgstr "O - ostalo"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_reject_wizard__rejection_type__o
+msgid "O - Other"
+msgstr "O - Ostalo"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__account_move_id
+msgid "Odoo Invoice"
+msgstr "Odoo račun"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Odoo could not create a vendor bill from document %s."
+msgstr "Odoo nije mogao kreirati račun dobavljača iz dokumenta %s."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_company.py:0
+msgid "Only administrators can change the ePoslovanje settings."
+msgstr "Postavke ePoslovanja može mijenjati samo administrator."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0 code:addons/l10n_hr_edi_eposlovanje/wizard/eposlovanje_reject_wizard.py:0
+msgid "Only received eInvoices that were not rejected yet can be rejected."
+msgstr "Odbiti se mogu samo primljeni eRačuni koji još nisu odbijeni."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Only the rejection of a rejected incoming eInvoice can be reported again."
+msgstr "Ponovno se može prijaviti samo odbijanje odbijenog ulaznog eRačuna."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__direction__outgoing
+msgid "Outgoing"
+msgstr "Izlazni"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Outgoing documents"
+msgstr "Izlazni dokumenti"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.actions.act_window,name:l10n_hr_edi_eposlovanje.action_eposlovanje_outgoing model:ir.ui.menu,name:l10n_hr_edi_eposlovanje.menu_eposlovanje_outgoing
+msgid "Outgoing eInvoices"
+msgstr "Izlazni eRačuni"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__partner_id
+msgid "Partner"
+msgstr "Partner"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Payment report corrected at the Tax Authority (ePoslovanje), the payment was removed or reduced: %(amount).2f %(cur)s, date %(date)s, payment method %(method)s."
+msgstr "Prijava naplate ispravljena kod Porezne uprave (ePoslovanje), uplata je uklonjena ili smanjena: %(amount).2f %(cur)s, datum %(date)s, način plaćanja %(method)s."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Payment report failed: %s"
+msgstr "Prijava naplate nije uspjela: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Payment reported to the Tax Authority (ePoslovanje): %(amount).2f %(cur)s, payment date %(date)s, payment method %(method)s."
+msgstr "Naplata prijavljena Poreznoj upravi (ePoslovanje): %(amount).2f %(cur)s, datum naplate %(date)s, način plaćanja %(method)s."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Payments reported: %s"
+msgstr "Broj prijavljenih naplata: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_uom_uom
+msgid "Product Unit of Measure"
+msgstr "JM proizvoda"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_company__eposlovanje_environment__production
+msgid "Production"
+msgstr "Produkcija"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__rating_ids
+msgid "Ratings"
+msgstr "Ocjene"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__raw_payload model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Raw API Data"
+msgstr "Izvorni API podaci"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__reason
+msgid "Reason"
+msgstr "Razlog"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Reason: %s. Check it with the customer and issue a credit note or a corrected invoice if needed."
+msgstr "Razlog: %s. Provjerite s kupcem i po potrebi izdajte knjižno odobrenje ili ispravljeni račun."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__inserted_on_display
+msgid "Received"
+msgstr "Zaprimljeno"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__inserted_on
+msgid "Received On"
+msgstr "Datum zaprimanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__account_move__eposlovanje_state__received
+msgid "Received eInvoice"
+msgstr "Primljeni eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_account_invoice_filter_eposlovanje
+msgid "Received eInvoices"
+msgstr "Primljeni eRačuni"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_partner__eposlovanje_ams_status model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_users__eposlovanje_ams_status
+msgid "Receives eInvoices (AMS)"
+msgstr "Prima eRačune (AMS)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_list
+msgid "Refresh"
+msgstr "Osvježi"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Refused"
+msgstr "Nije prihvaćen"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_partner__eposlovanje_ams_status__yes
+msgid "Registered"
+msgstr "U sustavu"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_reject_wizard_form
+msgid "Reject"
+msgstr "Odbij"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0 model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_reject_wizard_form model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "Reject eInvoice"
+msgstr "Odbij eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_eposlovanje_reject_wizard
+msgid "Reject incoming eInvoice"
+msgstr "Odbijanje ulaznog eRačuna"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__rejected model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__account_move__eposlovanje_state__rejected model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_search
+msgid "Rejected"
+msgstr "Odbijen"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__rejection_date
+msgid "Rejection Date"
+msgstr "Datum odbijanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__rejection_reason
+msgid "Rejection Reason"
+msgstr "Razlog odbijanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__rejection_type model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__rejection_type
+msgid "Rejection Type"
+msgstr "Vrsta odbijanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0 code:addons/l10n_hr_edi_eposlovanje/wizard/eposlovanje_reject_wizard.py:0
+msgid "Rejections are handled by the external bookkeeping service (Settings > Accounting > ePoslovanje > Bookkeeping)."
+msgstr "Odbijanja obavlja vanjsko knjigovodstvo (Postavke > Računovodstvo > ePoslovanje > Knjigovodstvo)."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "Report payment"
+msgstr "Prijavi naplatu"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "Report the payment to the Tax Authority through ePoslovanje?"
+msgstr "Prijaviti naplatu Poreznoj upravi preko ePoslovanja?"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Report the rejection to the Tax Authority again?"
+msgstr "Ponovno prijaviti odbijanje Poreznoj upravi?"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Request"
+msgstr "Zahtjev"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Result"
+msgstr "Rezultat"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "Retry fiscalization"
+msgstr "Ponovi fiskalizaciju"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Retry rejection report"
+msgstr "Ponovi prijavu odbijanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Greška u isporuci SMS-a"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Select incoming eInvoices without a vendor bill that were not rejected."
+msgstr "Odaberite ulazne eRačune koji nisu odbijeni i nemaju račun dobavljača."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.res_config_settings_view_form_eposlovanje
+msgid "Send and receive Croatian eInvoices (Fiscalization 2.0) through ePoslovanje. Invoices are sent with the standard Send button."
+msgstr "Slanje i primanje hrvatskih eRačuna (Fiskalizacija 2.0) putem ePoslovanja. Računi se šalju standardnim gumbom Pošalji."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__account_move__eposlovanje_state__sent
+msgid "Sent as eInvoice"
+msgstr "Poslan kao eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_archived model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_archived
+msgid "Signed eInvoice Archived"
+msgstr "Potpisani eRačun arhiviran"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0 model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__status model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Status"
+msgstr "Status"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__status_text
+msgid "Status Description"
+msgstr "Opis statusa"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__status_history model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Status History"
+msgstr "Povijest statusa"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__status_history_html
+msgid "Status History (table)"
+msgstr "Povijest statusa (tablica)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__ereporting_status__success
+msgid "Successful"
+msgstr "Uspješno"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__supplier_name model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Supplier"
+msgstr "Dobavljač"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__supplier_vat
+msgid "Supplier OIB"
+msgstr "OIB dobavljača"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "Synchronization"
+msgstr "Sinkronizacija"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_company__eposlovanje_environment__test
+msgid "Test"
+msgstr "Test"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.res_config_settings_view_form_eposlovanje
+msgid "Test connection"
+msgstr "Provjeri vezu"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "The Tax Authority refused the payment report of %(amount).2f (%(error)s). It counts as unreported again and is reported again (automatically or with Report payment)."
+msgstr "Porezna uprava je odbila prijavu naplate od %(amount).2f (%(error)s). Iznos se ponovno vodi kao neprijavljen i prijavit će se ponovno (automatski ili gumbom Prijavi naplatu)."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "The Tax Authority refused the rejection report (%s). Open the incoming eInvoice and click Retry rejection report."
+msgstr "Porezna uprava je odbila prijavu odbijanja (%s). Otvorite ulazni eRačun i kliknite Ponovi prijavu odbijanja."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "The customer rejected eInvoice %(number)s. Reason: %(reason)s"
+msgstr "Kupac je odbio eRačun %(number)s. Razlog: %(reason)s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_embed_pdf model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_embed_pdf
+msgid "The invoice PDF (the same report as for e-mail: set on the customer or the journal, otherwise the standard invoice) is embedded in the eInvoice, so the customer sees your layout."
+msgstr "PDF računa (isti ispis kao za e-poštu: postavljen na kupcu ili dnevniku, inače standardni račun) prilaže se u eRačun, pa kupac vidi vaš izgled računa."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "The rejection was reported to the Tax Authority again."
+msgstr "Odbijanje je ponovno prijavljeno Poreznoj upravi."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_archived model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_archived
+msgid "The signed XML and the PDF visualization from ePoslovanje are attached to this document."
+msgstr "Potpisani XML i PDF vizualizacija iz ePoslovanja priloženi su ovom dokumentu."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__archived
+msgid "The signed XML and the PDF visualization of the eInvoice are attached to the document."
+msgstr "Potpisani XML i PDF vizualizacija eRačuna priloženi su dokumentu."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_reject_wizard_form
+msgid ""
+"The supplier is notified and the rejection is reported to the Tax Authority.\n"
+"                    A draft vendor bill for this eInvoice is cancelled. This cannot be undone."
+msgstr ""
+"Dobavljač se obavještava, a odbijanje se prijavljuje Poreznoj upravi.\n"
+"                    Nacrt računa dobavljača za ovaj eRačun se otkazuje. Radnja se ne može poništiti."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "There are no unreported payments for this invoice."
+msgstr "Za ovaj račun nema neprijavljenih naplata."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "These invoices were sent or fiscalized and cannot be reset to draft: %s. Issue a credit note instead."
+msgstr "Ovi računi su poslani ili fiskalizirani i ne mogu se vratiti u nacrt: %s. Za ispravak izdajte knjižno odobrenje."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_partner.py:0
+msgid "This company has no business units; eInvoices are sent to its OIB."
+msgstr "Tvrtka nema poslovnih jedinica; eRačuni se šalju na njezin OIB."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_partner.py:0
+msgid "This contact has no valid Croatian OIB."
+msgstr "Kontakt nema ispravan hrvatski OIB."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "This eInvoice was rejected (type"
+msgstr "Ovaj eRačun je odbijen (vrsta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.constraint,message:l10n_hr_edi_eposlovanje.constraint_eposlovanje_document_unique_external_document
+msgid "This ePoslovanje document already exists."
+msgstr "Ovaj ePoslovanje dokument već postoji."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "This is handled by the external bookkeeping service (Settings > Accounting > ePoslovanje > Bookkeeping). It is disabled in Odoo so nothing is reported twice."
+msgstr "Ovo obavlja vanjsko knjigovodstvo (Postavke > Računovodstvo > ePoslovanje > Knjigovodstvo). U Odoo-u je onemogućeno, kako se ništa ne bi prijavilo dvaput."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "This vendor bill is not linked to an incoming eInvoice."
+msgstr "Ovaj račun dobavljača nije povezan s ulaznim eRačunom."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Time"
+msgstr "Vrijeme"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__rejection_type__u
+msgid "U"
+msgstr "U - utječe na obračun poreza"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_reject_wizard__rejection_type__u
+msgid "U - Data mismatch affecting tax calculation"
+msgstr "U - Neusklađenost podataka koja utječe na obračun poreza"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_uom_uom__eposlovanje_unece_code
+msgid "UN/ECE Code (eInvoice)"
+msgstr "UN/ECE kod (eRačun)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_uom_uom__eposlovanje_unece_code
+msgid "Unit of measure code for eInvoices (UN/ECE Rec 20), e.g. H87 = piece, XPK = package, LS = lump sum, MON = month, ANN = year, HUR = hour, DAY = day. If empty, the standard Odoo code is used (C62 for custom units)."
+msgstr "Kod jedinice mjere za eRačun (UN/ECE Rec 20), npr. H87 = komad, XPK = paket, LS = paušal, MON = mjesec, ANN = godina, HUR = sat, DAY = dan. Ako je prazno, koristi se standardni Odoo kod (C62 za vlastite jedinice)."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Unsupported ePoslovanje document direction: %s"
+msgstr "Nepodržani smjer ePoslovanje dokumenta: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "Waiting"
+msgstr "Na čekanju"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__website_message_ids
+msgid "Website Messages"
+msgstr "Poruke s web stranice"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_eposlovanje_document__website_message_ids
+msgid "Website communication history"
+msgstr "Povijest komunikacije s web stranice"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_partner__eposlovanje_ams_status model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_res_users__eposlovanje_ams_status
+msgid "Whether the company is registered for receiving eInvoices (AMS), as of the last check. Customers that are not registered are fiscalized without an eInvoice (IR) and receive the invoice by e-mail."
+msgstr "Je li tvrtka u sustavu za primanje eRačuna (AMS), prema zadnjoj provjeri. Kupcima izvan sustava račun se fiskalizira bez eRačuna (IR) i šalje e-poštom."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_search
+msgid "Without Odoo document"
+msgstr "Bez Odoo dokumenta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__eposlovanje_document__fiscalized__yes
+msgid "Yes"
+msgstr "Da"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields.selection,name:l10n_hr_edi_eposlovanje.selection__res_partner__invoice_sending_method__eposlovanje
+msgid "by ePoslovanje"
+msgstr "putem ePoslovanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.product_uom_form_view_eposlovanje
+msgid "e.g. XPK"
+msgstr "npr. XPK"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_reject_wizard_form
+msgid "e.g. wrong quantity on line 2"
+msgstr "npr. pogrešna količina u stavci 2"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_reject_wizard__document_id
+msgid "eInvoice"
+msgstr "eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "eInvoice %(number)s found in ePoslovanje (ID %(id)s) during synchronization: the invoice is marked as sent."
+msgstr "eRačun %(number)s pronađen je u ePoslovanju (ID %(id)s) tijekom sinkronizacije: račun je označen kao poslan."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Number %(number)s is already used in ePoslovanje by another eInvoice to this customer: ID %(id)s, issued %(issued)s, %(amount)s %(currency)s. This invoice was not sent. Continue the numbering after the last invoice issued outside Odoo: reset the invoice to draft, enter the next free number in the full format of the journal (e.g. %(example)s), confirm it and send it again."
+msgstr "Broj %(number)s u ePoslovanju već ima drugi eRačun ovom kupcu: ID %(id)s, izdan %(issued)s, %(amount)s %(currency)s. Ovaj račun nije poslan. Nastavite niz iza zadnjeg računa izdanog izvan Odoo-a: vratite račun u nacrt, upišite sljedeći slobodni broj u punom obliku dnevnika (npr. %(example)s), potvrdite ga i ponovno pošaljite."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "Number %(number)s is already used in ePoslovanje by another invoice to this customer, fiscalized without an eInvoice (IR) on %(issued)s. This invoice was not sent. Continue the numbering after the last invoice issued outside Odoo: reset the invoice to draft, enter the next free number in the full format of the journal (e.g. %(example)s), confirm it and send it again."
+msgstr "Broj %(number)s u ePoslovanju već ima drugi račun ovom kupcu, fiskaliziran bez eRačuna (IR) %(issued)s. Ovaj račun nije poslan. Nastavite niz iza zadnjeg računa izdanog izvan Odoo-a: vratite račun u nacrt, upišite sljedeći slobodni broj u punom obliku dnevnika (npr. %(example)s), potvrdite ga i ponovno pošaljite."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "eInvoice %(number)s was already in ePoslovanje (ID %(id)s), probably from an earlier attempt whose answer was lost. It was linked instead of sent again."
+msgstr "eRačun %(number)s već je bio u ePoslovanju (ID %(id)s), vjerojatno iz ranijeg pokušaja čiji se odgovor izgubio. Povezan je umjesto ponovnog slanja."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/wizard/eposlovanje_reject_wizard.py:0
+msgid "eInvoice rejected and reported to the Tax Authority (type %(type)s): %(reason)s"
+msgstr "eRačun odbijen i prijavljen Poreznoj upravi (vrsta %(type)s): %(reason)s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "eInvoice rejected by the customer"
+msgstr "Kupac je odbio eRačun"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "eInvoice sent through ePoslovanje (%(env)s), ID %(id)s. %(msg)s"
+msgstr "eRačun poslan putem ePoslovanja (%(env)s), ID %(id)s. %(msg)s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_partner_form_eposlovanje
+msgid "eInvoice units"
+msgstr "Jedinice eRačuna"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_move_form_eposlovanje
+msgid "ePoslovanje"
+msgstr "ePoslovanje"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_api.py:0
+msgid "ePoslovanje (%(code)s): %(error)s"
+msgstr "ePoslovanje (%(code)s): %(error)s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_api_key model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_api_key
+msgid "ePoslovanje API Key"
+msgstr "ePoslovanje API ključ"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_api.py:0
+msgid "The ePoslovanje API key of %s is missing. An administrator enters it in Settings > Accounting > ePoslovanje E-Invoicing (ePoslovanje API Key)."
+msgstr "Nedostaje ePoslovanje API ključ tvrtke %s. Upisuje ga administrator u Postavke > Računovodstvo > ePoslovanje eRačuni (ePoslovanje API ključ)."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_status model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_status
+msgid "ePoslovanje Document Status"
+msgstr "ePoslovanje status dokumenta"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_document_ids model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_document_ids
+msgid "ePoslovanje Documents"
+msgstr "ePoslovanje dokumenti"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.res_config_settings_view_form_eposlovanje
+msgid "ePoslovanje E-Invoicing"
+msgstr "ePoslovanje eRačuni"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_enabled model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_enabled
+msgid "ePoslovanje Enabled"
+msgstr "ePoslovanje uključen"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_company__eposlovanje_environment model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_res_config_settings__eposlovanje_environment
+msgid "ePoslovanje Environment"
+msgstr "ePoslovanje okruženje"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_external_id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_external_id model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__external_id
+msgid "ePoslovanje ID"
+msgstr "ePoslovanje ID"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_state model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_state
+msgid "ePoslovanje State"
+msgstr "ePoslovanje stanje"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "ePoslovanje did not return a document ID: %s"
+msgstr "ePoslovanje nije vratio ID dokumenta: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model,name:l10n_hr_edi_eposlovanje.model_eposlovanje_document model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "ePoslovanje document"
+msgstr "ePoslovanje dokument"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_list
+msgid "ePoslovanje documents"
+msgstr "ePoslovanje dokumenti"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "ePoslovanje is not enabled for %s. An administrator turns it on and enters the API key in Settings > Accounting > ePoslovanje E-Invoicing."
+msgstr "ePoslovanje nije uključen za %s. Uključuje ga administrator i upisuje API ključ u Postavke > Računovodstvo > ePoslovanje eRačuni."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move_send.py:0
+msgid "ePoslovanje is used only once per invoice, for confirmed customer invoices and credit notes to Croatian companies (contact type Company, with OIB). It will be skipped for: %s"
+msgstr "ePoslovanje se koristi jednom po računu, za potvrđene račune i odobrenja hrvatskim tvrtkama (vrsta kontakta Tvrtka, s OIB-om). Preskače se za: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_api.py:0
+msgid "ePoslovanje request failed: %s"
+msgstr "Zahtjev prema ePoslovanju nije uspio: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "ePoslovanje returned an unexpected list format."
+msgstr "ePoslovanje je vratio neočekivani format popisa."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0 code:addons/l10n_hr_edi_eposlovanje/models/res_config_settings.py:0
+msgid "ePoslovanje returned an unexpected response: %s"
+msgstr "ePoslovanje je vratio neočekivani odgovor: %s"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "ePoslovanje returned no XML for document %s."
+msgstr "ePoslovanje nije vratio XML za dokument %s."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "ePoslovanje validation failed:"
+msgstr "Validacija u ePoslovanju nije prošla:"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_account_invoice_filter_eposlovanje
+msgid "ePoslovanje: fiscalization error"
+msgstr "ePoslovanje: greška fiskalizacije"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move_send.py:0
+msgid "ePoslovanje: invoice %s was not sent."
+msgstr "ePoslovanje: račun %s nije poslan."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_account_invoice_filter_eposlovanje
+msgid "ePoslovanje: not sent"
+msgstr "ePoslovanje: nije poslano"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.actions.server,name:l10n_hr_edi_eposlovanje.action_server_eposlovanje_report_paid model:ir.actions.server,name:l10n_hr_edi_eposlovanje.ir_cron_eposlovanje_report_payments_ir_actions_server
+msgid "ePoslovanje: report payments"
+msgstr "ePoslovanje: prijavi naplatu"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.actions.server,name:l10n_hr_edi_eposlovanje.ir_cron_eposlovanje_sync_ir_actions_server
+msgid "ePoslovanje: synchronize documents"
+msgstr "ePoslovanje: sinkronizacija dokumenata"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move_send.py:0
+msgid "Odoo did not create the eInvoice XML (CIUS HR), so nothing was sent to ePoslovanje and the invoice is not fiscalized yet. Click Send again; if this repeats, contact your Odoo administrator (another module may change the eInvoice format)."
+msgstr "Odoo nije izradio XML eRačuna (CIUS HR), pa ništa nije poslano ePoslovanju i račun još nije fiskaliziran. Ponovno kliknite Pošalji; ako se ponovi, javite se administratoru Odoo-a (neki drugi modul možda mijenja format eRačuna)."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_account_invoice_filter_eposlovanje
+msgid "ePoslovanje: unreported payments"
+msgstr "ePoslovanje: neprijavljena naplata"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__ereporting_status model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "eReporting"
+msgstr "eIzvještavanje"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__ereporting_description
+msgid "eReporting Description"
+msgstr "Opis eIzvještavanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__ereporting_requests model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_form
+msgid "eReporting Details"
+msgstr "Detalji eIzvještavanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__ereporting_html
+msgid "eReporting Details (table)"
+msgstr "Detalji eIzvještavanja (tablica)"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_eposlovanje_document__ereporting_reference
+msgid "eReporting Reference"
+msgstr "Referenca eIzvještavanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi_eposlovanje.view_eposlovanje_document_search
+msgid "eReporting error"
+msgstr "Greška eIzvještavanja"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_config_settings.py:0
+msgid "off"
+msgstr "isključena"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/res_config_settings.py:0
+msgid "on"
+msgstr "uključena"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/eposlovanje_document.py:0
+msgid "unknown error"
+msgstr "nepoznata greška"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_payment_unconfirmed_on model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_payment_unconfirmed_on
+msgid "Payment Report Without Answer"
+msgstr "Prijava naplate bez odgovora"
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_payment_unconfirmed_on model:ir.model.fields,help:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_payment_unconfirmed_on
+msgid "A payment report got no answer from ePoslovanje (connection lost). Before the next report Odoo checks in ePoslovanje whether it was received, so it is never reported twice."
+msgstr "Prijava naplate nije dobila odgovor ePoslovanja (prekid veze). Prije sljedeće prijave Odoo provjeri u ePoslovanju je li zaprimljena, pa se naplata nikad ne prijavi dvaput."
+
+#. module: l10n_hr_edi_eposlovanje
+#: model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_bank_statement_line__eposlovanje_payment_unconfirmed_amount model:ir.model.fields,field_description:l10n_hr_edi_eposlovanje.field_account_move__eposlovanje_payment_unconfirmed_amount
+msgid "Amount Without Answer"
+msgstr "Iznos bez odgovora"
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "No answer from ePoslovanje to the payment report of %(amount).2f %(cur)s (%(error)s). Before the next report Odoo checks in ePoslovanje whether it was received."
+msgstr "ePoslovanje nije odgovorilo na prijavu naplate od %(amount).2f %(cur)s (%(error)s). Prije sljedeće prijave Odoo provjeri u ePoslovanju je li zaprimljena."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "The payment report of %(amount).2f %(cur)s without answer was received by ePoslovanje: it is not reported again."
+msgstr "Prijavu naplate od %(amount).2f %(cur)s bez odgovora ePoslovanje je zaprimilo: ne prijavljuje se ponovno."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "The payment report of %(amount).2f %(cur)s without answer did not reach ePoslovanje: it is reported again."
+msgstr "Prijava naplate od %(amount).2f %(cur)s bez odgovora nije stigla u ePoslovanje: prijavljuje se ponovno."
+
+#. module: l10n_hr_edi_eposlovanje
+#. odoo-python
+#: code:addons/l10n_hr_edi_eposlovanje/models/account_move.py:0
+msgid "No answer from ePoslovanje. Whether the payment report arrived is checked before the next report (see the chatter)."
+msgstr "ePoslovanje nije odgovorilo. Je li prijava naplate zaprimljena, provjerava se prije sljedeće prijave (vidi chatter)."

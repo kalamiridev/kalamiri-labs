@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_eposlovanje" model="ir.ui.view">
+        <field name="name">res.partner.form.eposlovanje</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_eposlovanje_business_units" type="object"
+                        class="oe_stat_button" icon="fa-sitemap"
+                        string="eInvoice units"
+                        invisible="not is_company or country_code != 'HR'"
+                        groups="account.group_account_invoice"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_property_form_eposlovanje" model="ir.ui.view">
+        <field name="name">res.partner.property.form.eposlovanje</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="account.view_partner_property_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_sending_method']" position="after">
+                <field name="eposlovanje_ams_status"
+                       invisible="not eposlovanje_ams_status or not is_company"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

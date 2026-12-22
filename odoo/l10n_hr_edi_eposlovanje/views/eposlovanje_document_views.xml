@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_eposlovanje_document_list" model="ir.ui.view">
+        <field name="name">eposlovanje.document.list</field>
+        <field name="model">eposlovanje.document</field>
+        <field name="arch" type="xml">
+            <list string="ePoslovanje documents" create="false" delete="false"
+                  decoration-muted="rejected">
+                <header>
+                    <button groups="account.group_account_invoice" name="action_sync_incoming" type="object" string="Refresh"
+                            class="btn-primary" display="always"
+                            invisible="context.get('eposlovanje_direction') != 'incoming'"/>
+                    <button groups="account.group_account_invoice" name="action_sync_outgoing" type="object" string="Refresh"
+                            class="btn-primary" display="always"
+                            invisible="context.get('eposlovanje_direction') != 'outgoing'"/>
+                    <button groups="account.group_account_invoice" name="action_create_vendor_bill" type="object" string="Create vendor bills"
+                            invisible="context.get('eposlovanje_direction') != 'incoming'"/>
+                </header>
+                <field name="issued_on_display"/>
+                <field name="document_id"/>
+                <!-- Name from the eInvoice: shown also when the partner is not in Odoo (yet). -->
+                <field name="supplier_name" column_invisible="context.get('eposlovanje_direction') == 'outgoing'"/>
+                <field name="customer_name" column_invisible="context.get('eposlovanje_direction') == 'incoming'"/>
+                <field name="partner_id" optional="hide"/>
+                <field name="account_move_id"/>
+                <field name="amount"/>
+                <field name="currency"/>
+                <field name="status_text"/>
+                <field name="fiscalized" widget="badge"
+                       decoration-success="fiscalized == 'yes'" decoration-danger="fiscalized == 'error'"/>
+                <field name="ereporting_status" widget="badge"
+                       decoration-success="ereporting_status == 'success'"
+                       decoration-danger="ereporting_status == 'error'"/>
+                <field name="rejected" optional="show" invisible="direction != 'incoming'"/>
+                <field name="direction" column_invisible="1"/>
+                <field name="modified_on_display" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_eposlovanje_document_form" model="ir.ui.view">
+        <field name="name">eposlovanje.document.form</field>
+        <field name="model">eposlovanje.document</field>
+        <field name="arch" type="xml">
+            <form string="ePoslovanje document" create="false" delete="false" edit="false">
+                <header>
+                    <button groups="account.group_account_invoice" name="action_create_vendor_bill" type="object" string="Create vendor bill"
+                            class="btn-primary"
+                            invisible="direction != 'incoming' or account_move_id or rejected or eposlovanje_bookkeeping == 'external'"/>
+                    <button groups="account.group_account_invoice" name="action_reject_open" type="object" string="Reject eInvoice"
+                            invisible="direction != 'incoming' or rejected or eposlovanje_bookkeeping == 'external'"/>
+                    <button groups="account.group_account_invoice" name="action_retry_rejection_report" type="object" string="Retry rejection report"
+                            class="btn-primary"
+                            invisible="direction != 'incoming' or not rejected or ereporting_status != 'error' or eposlovanje_bookkeeping == 'external'"
+                            confirm="Report the rejection to the Tax Authority again?"/>
+                    <button groups="account.group_account_invoice" name="action_fetch_archive" type="object" string="Download archive"
+                            invisible="archived"
+                            title="Attach the signed XML and the PDF visualization of the eInvoice from ePoslovanje. Done automatically at synchronization."/>
+                </header>
+                <div class="alert alert-warning mb-0" role="alert" invisible="not rejected">
+                    This eInvoice was rejected (type <field name="rejection_type" class="oe_inline"/>):
+                    <field name="rejection_reason" class="oe_inline"/>
+                </div>
+                <sheet>
+                    <group>
+                        <group string="Document">
+                            <field name="direction"/>
+                            <field name="eposlovanje_bookkeeping" invisible="1"/>
+                            <field name="external_id"/>
+                            <field name="document_id"/>
+                            <field name="document_type"/>
+                            <field name="issued_on_display"/>
+                            <field name="partner_id"/>
+                            <field name="account_move_id"/>
+                        </group>
+                        <group string="Status">
+                            <field name="amount"/>
+                            <field name="currency"/>
+                            <field name="status"/>
+                            <field name="status_text"/>
+                            <field name="fiscalized"/>
+                            <field name="fiscalization_reference"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Supplier">
+                            <field name="supplier_name"/>
+                            <field name="supplier_vat"/>
+                        </group>
+                        <group string="Customer">
+                            <field name="customer_name"/>
+                            <field name="customer_vat"/>
+                        </group>
+                    </group>
+                    <group string="eReporting">
+                        <field name="ereporting_status"/>
+                        <field name="ereporting_description"/>
+                        <field name="ereporting_reference"/>
+                    </group>
+                    <group string="Synchronization">
+                        <field name="inserted_on_display"/>
+                        <field name="modified_on_display"/>
+                        <field name="company_id" groups="base.group_multi_company"/>
+                    </group>
+                    <notebook>
+                        <page string="Status History" name="status_history">
+                            <field name="status_history_html" nolabel="1" readonly="1"/>
+                        </page>
+                        <page string="eReporting Details" name="ereporting_requests">
+                            <field name="ereporting_html" nolabel="1" readonly="1"/>
+                        </page>
+                        <page string="Raw API Data" name="raw_payload" groups="base.group_no_one">
+                            <field name="raw_payload" widget="json"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <!-- PDF visualization next to the document, signed XML in the attachments -->
+                <div class="o_attachment_preview"/>
+                <chatter reload_on_attachment="True"/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_eposlovanje_document_search" model="ir.ui.view">
+        <field name="name">eposlovanje.document.search</field>
+        <field name="model">eposlovanje.document</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="document_id"/>
+                <field name="partner_id"
+                       filter_domain="['|', '|', '|', '|', ('partner_id', 'ilike', self), ('supplier_name', 'ilike', self), ('customer_name', 'ilike', self), ('supplier_vat', 'ilike', self), ('customer_vat', 'ilike', self)]"/>
+                <filter string="Without Odoo document" name="no_move" domain="[('account_move_id', '=', False)]"/>
+                <filter string="Fiscalization error" name="fisc_error" domain="[('fiscalized', '=', 'error')]"/>
+                <filter string="eReporting error" name="ereporting_error" domain="[('ereporting_status', '=', 'error')]"/>
+                <filter string="Rejected" name="rejected" domain="[('rejected', '=', True)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_eposlovanje_incoming" model="ir.actions.act_window">
+        <field name="name">Incoming eInvoices</field>
+        <field name="res_model">eposlovanje.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('direction', '=', 'incoming')]</field>
+        <field name="context">{'eposlovanje_direction': 'incoming', 'create': False}</field>
+    </record>
+
+    <record id="action_eposlovanje_outgoing" model="ir.actions.act_window">
+        <field name="name">Outgoing eInvoices</field>
+        <field name="res_model">eposlovanje.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('direction', '=', 'outgoing')]</field>
+        <field name="context">{'eposlovanje_direction': 'outgoing', 'create': False}</field>
+    </record>
+
+    <menuitem id="menu_eposlovanje_outgoing" name="Outgoing eInvoices" parent="account.menu_finance_receivables"
+              action="action_eposlovanje_outgoing" sequence="90"
+              groups="account.group_account_invoice,account.group_account_readonly"/>
+    <menuitem id="menu_eposlovanje_incoming" name="Incoming eInvoices" parent="account.menu_finance_payables"
+              action="action_eposlovanje_incoming" sequence="90"
+              groups="account.group_account_invoice,account.group_account_readonly"/>
+
+</odoo>

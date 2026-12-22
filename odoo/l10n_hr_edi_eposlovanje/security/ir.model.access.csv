@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_eposlovanje_document_account_user,ePoslovanje document accounting user,model_eposlovanje_document,account.group_account_invoice,1,1,1,0
+access_eposlovanje_document_account_readonly,ePoslovanje document accounting readonly,model_eposlovanje_document,account.group_account_readonly,1,0,0,0
+access_eposlovanje_reject_wizard,ePoslovanje reject wizard,model_eposlovanje_reject_wizard,account.group_account_invoice,1,1,1,1

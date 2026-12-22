@@ -30,6 +30,7 @@ where they are developed; release tools are in [`odoo/tools`](./odoo/tools/).
 
 | Module | Description |
 |---|---|
+| [`l10n_hr_edi_eposlovanje`](./odoo/l10n_hr_edi_eposlovanje/) | Croatian eInvoices, Fiscalization 2.0 and eReporting through the ePoslovanje.hr intermediary |
 | [`l10n_hr_price_list`](./odoo/l10n_hr_price_list/) | Public price lists of goods and services for consumers (CSV, per premises, with the base price, NN 132/26), with an optional webhook |
 
 ## Licensing

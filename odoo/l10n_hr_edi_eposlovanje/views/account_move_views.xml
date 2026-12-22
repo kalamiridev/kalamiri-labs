@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_move_form_eposlovanje" model="ir.ui.view">
+        <field name="name">account.move.form.eposlovanje</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+
+            <!-- Sending is done with the standard "Send" button. Here only what may need action. -->
+            <xpath expr="//header" position="inside">
+                <button name="action_eposlovanje_report_paid" type="object"
+                        string="Report payment"
+                        invisible="move_type != 'out_invoice' or eposlovanje_state not in ('sent', 'reported') or l10n_hr_fiscalization_status != '0' or not l10n_hr_payment_unreported or eposlovanje_bookkeeping == 'external'"
+                        confirm="Report the payment to the Tax Authority through ePoslovanje?"
+                        groups="account.group_account_invoice"/>
+                <button name="action_eposlovanje_fiscalize" type="object" string="Retry fiscalization"
+                        class="btn-primary"
+                        invisible="eposlovanje_state != 'sent' or l10n_hr_fiscalization_status != '1'"
+                        groups="account.group_account_invoice"/>
+                <button name="action_eposlovanje_reject_open" type="object" string="Reject eInvoice"
+                        invisible="eposlovanje_state != 'received' or eposlovanje_bookkeeping == 'external'"
+                        groups="account.group_account_invoice"/>
+            </xpath>
+
+            <!-- In the standard Croatian tab (l10n_hr_edi), below its fiscalization and payment data. -->
+            <xpath expr="//page[@name='page_hr_edi_tab']" position="inside">
+                <group string="ePoslovanje" name="eposlovanje" invisible="not eposlovanje_state">
+                    <group>
+                        <field name="eposlovanje_state"/>
+                        <field name="eposlovanje_external_id" invisible="not eposlovanje_external_id"/>
+                        <field name="eposlovanje_status" invisible="not eposlovanje_status"/>
+                    </group>
+                    <group invisible="not eposlovanje_external_id">
+                        <field name="eposlovanje_archived"/>
+                        <button name="action_eposlovanje_fetch_archive" type="object"
+                                string="Download signed eInvoice" class="btn btn-secondary" colspan="2"
+                                invisible="eposlovanje_archived"
+                                groups="account.group_account_invoice"/>
+                    </group>
+                    <field name="eposlovanje_document_ids" colspan="2" nolabel="1"
+                           invisible="not eposlovanje_external_id">
+                        <list>
+                            <field name="document_id"/>
+                            <field name="issued_on"/>
+                            <field name="fiscalized"/>
+                            <field name="ereporting_status"/>
+                        </list>
+                    </field>
+                </group>
+            </xpath>
+
+        </field>
+    </record>
+
+    <record id="view_account_invoice_filter_eposlovanje" model="ir.ui.view">
+        <field name="name">account.move.search.eposlovanje</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter string="ePoslovanje: not sent" name="eposlovanje_not_sent"
+                        domain="[('state', '=', 'posted'), ('move_type', 'in', ('out_invoice', 'out_refund')), ('eposlovanje_state', '=', False), ('company_id.eposlovanje_enabled', '=', True),('commercial_partner_id.is_company', '=', True), '|', ('commercial_partner_id.vat', '=ilike', 'HR___________'), ('commercial_partner_id.vat', '=like', '___________')]"/>
+                <filter string="ePoslovanje: fiscalization error" name="eposlovanje_fisc_error"
+                        domain="[('eposlovanje_state', '=', 'sent'), ('l10n_hr_edi_addendum_id.fiscalization_status', '=', '1')]"/>
+                <filter string="ePoslovanje: unreported payments" name="eposlovanje_unreported"
+                        domain="[('eposlovanje_state', 'in', ('sent', 'reported')), ('l10n_hr_payment_unreported', '!=', False)]"/>
+                <filter string="Received eInvoices" name="eposlovanje_received"
+                        domain="[('eposlovanje_state', 'in', ('received', 'rejected'))]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- "MER: Report payments" of l10n_hr_edi reports through another intermediary (moj-eRačun).
+         With ePoslovanje it only confuses users: keep it for the developer mode. -->
+    <record id="view_invoice_tree_eposlovanje" model="ir.ui.view">
+        <field name="name">account.invoice.list.eposlovanje</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="l10n_hr_edi.view_invoice_tree_inherit"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='l10n_hr_edi_mer_action_report_paid']" position="attributes">
+                <attribute name="groups">base.group_no_one</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_server_eposlovanje_report_paid" model="ir.actions.server">
+        <field name="name">ePoslovanje: report payments</field>
+        <field name="model_id" ref="account.model_account_move"/>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_view_types">list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_eposlovanje_report_paid()</field>
+        <field name="group_ids" eval="[(4, ref('account.group_account_invoice'))]"/>
+    </record>
+
+</odoo>

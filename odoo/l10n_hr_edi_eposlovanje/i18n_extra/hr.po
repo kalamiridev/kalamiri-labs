@@ -1,0 +1,1027 @@
+# Croatian translation of the Odoo 19 module l10n_hr_edi (fields, selections, views, menus),
+# shipped with this module because Odoo's own Croatian translation of l10n_hr_edi is incomplete.
+# Messages in the Python code of l10n_hr_edi cannot be translated from here.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_mojeracun_reject_wizard__rejection_type__n
+msgid "'N' - Data discrepancy that does not affect tax calculation"
+msgstr "'N' - Nepodudaranje podataka koje ne utječe na izračun poreza"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_mojeracun_reject_wizard__rejection_type__o
+msgid "'O' - Other"
+msgstr "'O' - Ostalo"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_mojeracun_reject_wizard__rejection_type__u
+msgid "'U' - Data discrepancy that affects tax calculation"
+msgstr "'U' - Nepodudaranje podataka koje utječe na izračun poreza"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_journal_dashboard_kanban_view
+msgid "(Fetch all)"
+msgstr "(Dohvati sve)"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid ""
+"<br/>\n"
+"                    <strong>Issuing Operator OIB</strong> <br/>"
+msgstr ""
+"<br/>\n"
+"                    <strong>OIB operatera</strong> <br/>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid ""
+"<br/>\n"
+"                    <strong>Place of Issue</strong> <br/>"
+msgstr ""
+"<br/>\n"
+"                    <strong>Mjesto izdavanja</strong> <br/>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.document_tax_totals_company_currency_template_inherit
+msgid "<span> = </span>"
+msgstr "<span> = </span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.document_tax_totals_company_currency_template_inherit
+msgid "<span>1 </span>"
+msgstr "<span>1 </span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid "<span>Croatian Payment Method Type: </span>"
+msgstr "<span>Način plaćanja: </span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid "<span>KPD Category</span>"
+msgstr "<span>KPD</span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid ""
+"<span>This document is dated before 01.01.2026 and is not fiscalized by "
+"MojEracun</span>"
+msgstr ""
+"<span>Dokument je izdan prije 01.01.2026. i ne fiskalizira se putem moj-eRačuna</span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid ""
+"<span>Warning: some payments for this document are not reported to the Tax "
+"Autority</span>"
+msgstr ""
+"<span>Upozorenje: dio naplate ovog dokumenta nije prijavljen Poreznoj upravi</span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid ""
+"<span>Warning: this document was not successfully delivered to the recepient"
+" via EDI and needs to be sent manually (ex. via e-mail)</span>"
+msgstr ""
+"<span>Upozorenje: dokument nije dostavljen primatelju kao eRačun i treba ga poslati na drugi način (npr. e-poštom)</span>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid "<strong>Invoicing Time</strong> <br/>"
+msgstr "<strong>Vrijeme izdavanja</strong> <br/>"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.report_invoice_document_inherit
+msgid "<strong>Issuing Operator Label</strong> <br/>"
+msgstr "<strong>Oznaka operatera</strong> <br/>"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__0
+msgid "APPROVED"
+msgstr "Prihvaćeno"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Predložak kontnog plana"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_move_send
+msgid "Account Move Send"
+msgstr "Slanje knjiženja"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "Accounting information"
+msgstr "Računovodstveni podaci"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Activate"
+msgstr "Aktiviraj"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_company__l10n_hr_mer_connection_state__active
+msgid "Active"
+msgstr "Aktivan"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_sequence_mixin
+msgid "Automatic sequence"
+msgstr "Automatsko numeriranje"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "Business Document Status"
+msgstr "Poslovni status dokumenta"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_process_type
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_process_type
+msgid "Business Process Type"
+msgstr "Vrsta poslovnog procesa"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Business Software (ERP) ID"
+msgstr "ID poslovnog softvera (ERP)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_company_bu
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__l10n_hr_business_unit_code
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_users__l10n_hr_business_unit_code
+msgid "Business Unit Code"
+msgstr "Šifra poslovne jedinice"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_business_document_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_business_document_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__business_document_status
+msgid "Business document status"
+msgstr "Poslovni status dokumenta"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_business_premises_label
+msgid "Business premises label"
+msgstr "Oznaka poslovnog prostora"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_business_premises_label_refund
+msgid "Business premises label (refund approval)"
+msgstr "Oznaka poslovnog prostora (odobrenja)"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_edi_xml_ubl_hr
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_partner__invoice_edi_format__ubl_hr
+msgid "CIUS HR"
+msgstr "CIUS HR"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__45
+msgid "Canceled"
+msgstr "Otkazano"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__category_name
+msgid "Categody code name"
+msgstr "Naziv šifre kategorije"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__name
+msgid "Code"
+msgstr "Šifra"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_res_company
+msgid "Companies"
+msgstr "Tvrtke"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Company Business Unit (PJ)"
+msgstr "Poslovna jedinica tvrtke (PJ)"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Company ID (OIB or GIN)"
+msgstr "ID tvrtke (OIB ili GIN)"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfiguracijske postavke"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__create_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__create_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__create_uid
+msgid "Created by"
+msgstr "Kreirao"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__create_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__create_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__create_date
+msgid "Created on"
+msgstr "Kreirano"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "Croatia: Fiscalization 2.0"
+msgstr "Fiskalizacija"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_l10n_hr_kpd_category
+msgid "Croatian KPD Category"
+msgstr "KPD (Klasifikacija proizvoda po djelatnostima)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_tax__l10n_hr_tax_category_id
+msgid "Croatian Tax Expence Category"
+msgstr "Porezna kategorija (HR)"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_l10n_hr_tax_category
+msgid "Croatian tax expence categories"
+msgstr "Porezne kategorije (HR)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__currency_id
+msgid "Currency"
+msgstr "Valuta"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Current status"
+msgstr "Trenutno stanje"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_customer_defined_process_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_customer_defined_process_name
+msgid "Custom Process Name"
+msgstr "Naziv vlastitog procesa"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Deactivate"
+msgstr "Deaktiviraj"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_res_company__l10n_hr_mer_software_ident
+#: model:ir.model.fields,help:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_software_ident
+msgid "Default SoftwareID for Odoo is 'Saodoo-001'"
+msgstr "Zadani SoftwareID za Odoo je 'Saodoo-001'"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__40
+msgid "Delivered"
+msgstr "Dostavljeno"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__70
+msgid "Delivered (eReporting)"
+msgstr "Dostavljeno (eIzvještavanje)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__fiscalization_channel_type__0
+msgid "Delivered via EDI"
+msgstr "Dostavljeno kao eRačun"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_channel_type
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_channel_type
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_channel_type
+msgid "Delivery channel type"
+msgstr "Kanal dostave"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_company__l10n_hr_mer_connection_mode__demo
+msgid "Demo"
+msgstr "Demo"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__description
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__description
+msgid "Description"
+msgstr "Opis"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_chart_template__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_edi_xml_ubl_hr__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move_send__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_tax__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_product_template__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__display_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_sequence_mixin__display_name
+msgid "Display Name"
+msgstr "Naziv za prikaz"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_business_status_reason
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_business_status_reason
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__business_status_reason
+msgid "Document rejection reason"
+msgstr "Razlog odbijanja dokumenta"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_l10n_hr_edi_addendum
+msgid "EDI and fiscalization information for Croatian electronic invoicing"
+msgstr "Podaci o eRačunu i fiskalizaciji (Hrvatska)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_error
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_error
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_error
+msgid "Error reported for fiscalization"
+msgstr "Greška fiskalizacije"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_journal_dashboard_kanban_view
+msgid "Fetch new invoices from MojEracun"
+msgstr "Dohvati nove račune iz moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_journal_dashboard_kanban_view
+msgid "Fetch status for MojEracun invoices"
+msgstr "Dohvati status računa iz moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscal_user_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscal_user_id
+msgid "Fiscal User"
+msgstr "Operater"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "Fiscalization"
+msgstr "Fiskalizacija"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_account_journal_form_inherit
+msgid "Fiscalization (HR)"
+msgstr "Fiskalizacija (HR)"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "Fiscalization 2.0 Status"
+msgstr "Status fiskalizacije 2.0"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_request
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_request
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_request
+msgid "Fiscalization request ID"
+msgstr "ID zahtjeva za fiskalizaciju"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_status
+msgid "Fiscalization status"
+msgstr "Status fiskalizacije"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_edi_addendum_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_edi_addendum_id
+msgid "HR EDI Addendum"
+msgstr "Fiskalni podaci eRačuna (HR)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__code_hr
+msgid "HR tax category code"
+msgstr "HR šifra porezne kategorije"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_account_invoice_filter_inherit
+msgid "Has unreported payments"
+msgstr "Ima neprijavljenu naplatu"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_chart_template__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_edi_xml_ubl_hr__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move_line__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move_send__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_tax__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_product_template__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_sequence_mixin__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_channel_type
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_channel_type
+#: model:ir.model.fields,help:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_channel_type
+msgid ""
+"If delivery via EDI fails, the invoice is reported to tax authorities but "
+"has to be delivered to the client via other means (ex. e-mail)."
+msgstr ""
+"Ako dostava eRačuna ne uspije, račun se prijavljuje Poreznoj upravi, ali ga kupcu treba dostaviti na drugi način (npr. e-poštom)."
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid ""
+"If you have not used Company BU/PJ for registering on MojEracun, leave this "
+"field blank."
+msgstr ""
+"Ako pri registraciji na moj-eRačun niste naveli poslovnu jedinicu (PJ), ostavite ovo polje prazno."
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__20
+msgid "In validation"
+msgstr "U provjeri"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_company__l10n_hr_mer_connection_state__inactive
+msgid "Inactive"
+msgstr "Neaktivan"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Incoming E-Invoices Journal"
+msgstr "Dnevnik ulaznih eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__sector
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.l10n_hr_kpd_category_view_search
+msgid "Industry"
+msgstr "Područje djelatnosti"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_fiscalization_number
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_fiscalization_number
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__fiscalization_number
+msgid "Invoice fiscalization number"
+msgstr "Fiskalni broj računa"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__invoice_sending_method
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_users__invoice_sending_method
+msgid "Invoice sending"
+msgstr "Slanje računa"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_account_invoice_filter_inherit
+msgid "Is a MER document"
+msgstr "Dokument moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_issuing_device_label
+msgid "Issuing device label"
+msgstr "Oznaka naplatnog uređaja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_issuing_device_label_refund
+msgid "Issuing device label (refund approval)"
+msgstr "Oznaka naplatnog uređaja (odobrenja)"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_journal
+msgid "Journal"
+msgstr "Dnevnik"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_move
+msgid "Journal Entry"
+msgstr "Temeljnica"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_move_line
+msgid "Journal Item"
+msgstr "Stavka dnevnika"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_is_mer_journal
+msgid "Journal used for eRacun via MojEracun"
+msgstr "Dnevnik za eRačune putem moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.l10n_hr_kpd_category_view_search
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.l10n_hr_kpd_category_view_tree
+msgid "KPD Category"
+msgstr "KPD šifra"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move_line__l10n_hr_kpd_category_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_product_product__l10n_hr_kpd_category_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_product_template__l10n_hr_kpd_category_id
+msgid "KPD category"
+msgstr "KPD šifra"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_payment_unreported
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_payment_unreported
+msgid "L10N Hr Payment Unreported"
+msgstr "Neprijavljena naplata"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__write_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__write_uid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__write_uid
+msgid "Last Updated by"
+msgstr "Zadnji ažurirao"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__write_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_kpd_category__write_date
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__write_date
+msgid "Last Updated on"
+msgstr "Zadnje ažurirano"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "MER: Fetch status"
+msgstr "MER: Dohvati status"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "MER: Reject eRacun"
+msgstr "MER: Odbij eRačun"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "MER: Report payments"
+msgstr "MER: Prijavi naplatu"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "MojEracun"
+msgstr "moj-eRačun"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_company_ident
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_company_ident
+msgid "MojEracun CompanyId"
+msgstr "ID tvrtke u moj-eRačunu"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "MojEracun E-Invoicing"
+msgstr "eRačuni putem moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "MojEracun Operating Mode"
+msgstr "Način rada moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_connection_mode
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_connection_mode
+msgid "MojEracun Operating mode"
+msgstr "Način rada moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_l10n_hr_edi_mojeracun_reject_wizard
+msgid "MojEracun Reject Invoice Wizard"
+msgstr "Odbijanje eRačuna (moj-eRačun)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_software_ident
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_software_ident
+msgid "MojEracun SoftwareId"
+msgstr "ID softvera u moj-eRačunu"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "MojEracun Status"
+msgstr "Status moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_journal__l10n_hr_mer_connection_state
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_connection_state
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_connection_state
+msgid "MojEracun connection status"
+msgstr "Stanje veze s moj-eRačunom"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_mer_document_eid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_mer_document_eid
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__mer_document_eid
+msgid "MojEracun document ElectronicId"
+msgstr "ElectronicId dokumenta u moj-eRačunu"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_mer_document_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_mer_document_status
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__mer_document_status
+msgid "MojEracun document status"
+msgstr "Status dokumenta u moj-eRačunu"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "MojEracun eID"
+msgstr "eID u moj-eRačunu"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_mer_document_status
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_move__l10n_hr_mer_document_status
+#: model:ir.model.fields,help:l10n_hr_edi.field_l10n_hr_edi_addendum__mer_document_status
+msgid ""
+"MojEracun internal document status - to be validated and received by the "
+"customer."
+msgstr ""
+"Interni status dokumenta u moj-eRačunu - od provjere do primitka kod kupca."
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_password
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_password
+msgid "MojEracun password"
+msgstr "Zaporka za moj-eRačun"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "MojEracun portal"
+msgstr "portalu moj-eRačun"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_username
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_username
+msgid "MojEracun username"
+msgstr "Korisničko ime za moj-eRačun"
+
+#. module: l10n_hr_edi
+#: model:ir.actions.server,name:l10n_hr_edi.ir_cron_mer_archive_signed_xmls_ir_actions_server
+msgid "MojEracun: archived signed XMLs"
+msgstr "moj-eRačun: arhiviranje potpisanih XML-ova"
+
+#. module: l10n_hr_edi
+#: model:ir.actions.server,name:l10n_hr_edi.ir_cron_mer_get_new_documents_ir_actions_server
+msgid "MojEracun: retrieve new documents"
+msgstr "moj-eRačun: dohvat novih dokumenata"
+
+#. module: l10n_hr_edi
+#: model:ir.actions.server,name:l10n_hr_edi.ir_cron_mer_update_document_status_ir_actions_server
+msgid "MojEracun: update statuses of documents"
+msgstr "moj-eRačun: osvježavanje statusa dokumenata"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__move_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__move_id
+msgid "Move"
+msgstr "Temeljnica"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_journal__l10n_hr_business_premises_label
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_journal__l10n_hr_business_premises_label_refund
+msgid ""
+"Must contain at least one character and a maximum of 20 numeric (0-9) and/or"
+" alphabetic (a-z, A-Z) characters."
+msgstr ""
+"Najmanje jedan, a najviše 20 znakova: brojke (0-9) i/ili slova (a-z, A-Z)."
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_journal__l10n_hr_issuing_device_label
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_journal__l10n_hr_issuing_device_label_refund
+msgid "Must contain only numeric characters"
+msgstr "Smije sadržavati samo brojke"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__name
+msgid "Name/Mark"
+msgstr "Naziv/oznaka"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__none
+msgid "None"
+msgstr "Nema"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__fiscalization_channel_type__1
+msgid "Not delivered via EDI"
+msgstr "Nije dostavljeno kao eRačun"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__payment_method_type__o
+msgid "Obračunsko plaćanje"
+msgstr "Obračunsko plaćanje"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_operator_name
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_operator_name
+msgid "Operator Label"
+msgstr "Oznaka operatera"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_operator_oib
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_operator_oib
+msgid "Operator OIB"
+msgstr "OIB operatera"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__payment_method_type__z
+msgid "Ostalo"
+msgstr "Ostalo"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p10
+msgid "P10: Issuing a corrective invoice (reversal/correction of invoice)"
+msgstr "P10: Izdavanje korektivnog računa (storno/ispravak računa)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p11
+msgid "P11: Issuing partial and final invoices"
+msgstr "P11: Izdavanje djelomičnih i završnih računa"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p12
+msgid "P12: Self-issuance of invoice"
+msgstr "P12: Samoizdavanje računa"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p1
+msgid ""
+"P1: Issuing invoices for deliveries of goods and services according to "
+"purchase orders, based on contracts"
+msgstr ""
+"P1: Izdavanje računa za isporuke robe i usluga prema narudžbenicama, na temelju ugovora"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p2
+msgid ""
+"P2: Periodic invoicing for deliveries of goods and services based on "
+"contracts"
+msgstr ""
+"P2: Periodično izdavanje računa za isporuke robe i usluga na temelju ugovora"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p3
+msgid ""
+"P3: Issuing invoices for delivery according to an independent purchase order"
+msgstr ""
+"P3: Izdavanje računa za isporuku prema samostalnoj narudžbenici"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p4
+msgid "P4: Prepayment (advance payment)"
+msgstr "P4: Plaćanje predujma (avansno plaćanje)"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p5
+msgid "P5: Payment on the spot (Sport payment)"
+msgstr "P5: Plaćanje na licu mjesta"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p6
+msgid "P6: Payment before delivery, based on purchase order"
+msgstr "P6: Plaćanje prije isporuke, na temelju narudžbenice"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p7
+msgid "P7: Issuing invoices with references to the delivery note"
+msgstr "P7: Izdavanje računa s pozivom na otpremnicu"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p8
+msgid "P8: Issuing invoices with references to the shipping and receipt notes"
+msgstr "P8: Izdavanje računa s pozivom na otpremnicu i primku"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p99
+msgid "P99: Customer-defined process"
+msgstr "P99: Proces koji definira kupac"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__account_move__l10n_hr_process_type__p9
+msgid ""
+"P9: Credits or invoices with negative amounts, issued for various reasons, "
+"including empty returns packaging"
+msgstr ""
+"P9: Odobrenja ili računi s negativnim iznosima, izdani iz raznih razloga, uključujući povrat ambalaže"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__2
+msgid "PAYMENT_FULFILLED"
+msgstr "Plaćeno u cijelosti"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__3
+msgid "PAYMENT_PARTIALLY_FULLFILLED"
+msgstr "Djelomično plaćeno"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Password"
+msgstr "Zaporka"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_payment_method_type
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_payment_method_type
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__payment_method_type
+msgid "Payment Method Type"
+msgstr "Način plaćanja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_payment_reported_amount
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_payment_reported_amount
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__payment_reported_amount
+msgid "Payment amount already reported to Tax Authority"
+msgstr "Naplaćeni iznos prijavljen Poreznoj upravi"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.account_move_form_inherit
+msgid "Payment reporting"
+msgstr "Prijava naplate"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__fiscalization_status__2
+msgid "Pending"
+msgstr "Na čekanju"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__l10n_hr_personal_oib
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_users__l10n_hr_personal_oib
+msgid "Personal OIB"
+msgstr "Osobni OIB"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_product_template
+msgid "Product"
+msgstr "Proizvod"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_company__l10n_hr_mer_connection_mode__prod
+msgid "Production"
+msgstr "Produkcija"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.mojeracun_reject_wizard_form
+msgid "Provide a reason for rejection"
+msgstr "Upišite razlog odbijanja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__99
+msgid "RECEIVED"
+msgstr "Zaprimljeno"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__4
+msgid "RECEIVING_CONFIRMED"
+msgstr "Potvrđen primitak"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__business_document_status__1
+msgid "REJECTED"
+msgstr "Odbijeno"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.mojeracun_reject_wizard_form
+msgid "Reject MojEracun invoice with the following reasoning:"
+msgstr "Odbij eRačun u moj-eRačunu s obrazloženjem:"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.mojeracun_reject_wizard_form
+msgid "Reject invoice"
+msgstr "Odbij račun"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.mojeracun_reject_wizard_form
+msgid "Rejection Reason Description"
+msgstr "Opis razloga odbijanja"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.mojeracun_reject_wizard_form
+msgid "Rejection Reason Type"
+msgstr "Vrsta razloga odbijanja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__rejection_description
+msgid "Rejection reason description"
+msgstr "Opis razloga odbijanja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_mojeracun_reject_wizard__rejection_type
+msgid "Rejection reason type"
+msgstr "Vrsta razloga odbijanja"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.view_invoice_tree_inherit
+msgid "Reported Paid"
+msgstr "Prijavljena naplata"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_customer_defined_process_name
+#: model:ir.model.fields,help:l10n_hr_edi.field_account_move__l10n_hr_customer_defined_process_name
+msgid ""
+"Required when Process Type is P99. Specify the name of your custom business "
+"process. This will appear in the UBL as P99:YourProcessName"
+msgstr ""
+"Obavezno kad je vrsta procesa P99. Upišite naziv vlastitog poslovnog procesa. U UBL-u će biti zapisan kao P99:NazivProcesa"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Requires registration on"
+msgstr "Potrebna je registracija na"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__30
+msgid "Sent"
+msgstr "Poslano"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Service credentials"
+msgstr "Pristupni podaci"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__mer_signed_xml_archived
+msgid "Signed XML archived"
+msgstr "Potpisani XML arhiviran"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__fiscalization_status__0
+msgid "Successful"
+msgstr "Uspješno"
+
+#. module: l10n_hr_edi
+#: model:ir.model,name:l10n_hr_edi.model_account_tax
+msgid "Tax"
+msgstr "Porez"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_company__l10n_hr_mer_connection_mode__test
+msgid "Test"
+msgstr "Test"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_bank_statement_line__l10n_hr_invoice_sending_time
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_account_move__l10n_hr_invoice_sending_time
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_edi_addendum__invoice_sending_time
+msgid "Time of invoicing"
+msgstr "Vrijeme izdavanja"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__payment_method_type__t
+msgid "Transakcijski račun"
+msgstr "Transakcijski račun"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__code_untdid
+msgid "UNTDID code"
+msgstr "UNTDID šifra"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_l10n_hr_tax_category__code_tax_scheme
+msgid "UNTDID tax scheme code"
+msgstr "UNTDID šifra vrste poreza"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__fiscalization_status__1
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__l10n_hr_edi_addendum__mer_document_status__50
+msgid "Unsuccessful"
+msgstr "Neuspješno"
+
+#. module: l10n_hr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_hr_edi.res_config_settings_view_form
+msgid "Username"
+msgstr "Korisničko ime"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields.selection,name:l10n_hr_edi.selection__res_partner__invoice_sending_method__mojeracun
+msgid "by MojEracun"
+msgstr "putem moj-eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_partner__invoice_edi_format
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_users__invoice_edi_format
+msgid "eInvoice format"
+msgstr "Format eRačuna"
+
+#. module: l10n_hr_edi
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_company__l10n_hr_mer_purchase_journal_id
+#: model:ir.model.fields,field_description:l10n_hr_edi.field_res_config_settings__l10n_hr_mer_purchase_journal_id
+msgid "eracun Purchase Journal"
+msgstr "Dnevnik ulaznih eRačuna"

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_eposlovanje_reject_wizard_form" model="ir.ui.view">
+        <field name="name">eposlovanje.reject.wizard.form</field>
+        <field name="model">eposlovanje.reject.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Reject eInvoice">
+                <p class="text-muted">
+                    The supplier is notified and the rejection is reported to the Tax Authority.
+                    A draft vendor bill for this eInvoice is cancelled. This cannot be undone.
+                </p>
+                <group>
+                    <field name="document_id"/>
+                    <field name="rejection_type" widget="radio"/>
+                    <field name="rejection_date"/>
+                    <field name="reason" placeholder="e.g. wrong quantity on line 2"/>
+                </group>
+                <footer>
+                    <button name="action_reject" type="object" string="Reject" class="btn-danger"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+</odoo>

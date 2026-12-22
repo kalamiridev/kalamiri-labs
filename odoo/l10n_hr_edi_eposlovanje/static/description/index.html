@@ -1,0 +1,74 @@
+<section class="container py-4" style="max-width: 1000px;">
+  <div class="text-center mb-4">
+    <h1 style="color:#0b121a;">ePoslovanje E-Invoicing</h1>
+    <h4 class="text-muted">Croatia &middot; Fiscalization 2.0 &middot; Odoo 19 Community and Enterprise</h4>
+    <p class="mt-3">
+      Sends and receives Croatian eInvoices (B2B) through the information intermediary
+      <a href="https://eposlovanje.hr">ePoslovanje.hr</a>, with fiscalization and eReporting. You keep using the
+      standard <strong>Send</strong> button; the module chooses what the law requires for that customer.
+    </p>
+  </div>
+
+  <div class="alert alert-info">
+    <strong>Hrvatski:</strong> slanje i primanje eRa&#269;una iz Odooa putem informacijskog posrednika ePoslovanje.hr,
+    s fiskalizacijom (Fiskalizacija 2.0) i eIzvje&scaron;tavanjem. Potvrdite ra&#269;un i kliknete <em>Po&scaron;alji</em>;
+    ulazni eRa&#269;uni postaju nacrti ra&#269;una dobavlja&#269;a. Su&#269;elje je prevedeno na hrvatski, a upute su u
+    README-u modula.
+  </div>
+
+  <h2 class="mt-5">What it does</h2>
+  <ul>
+    <li><strong>One button</strong>: customers registered for eInvoices (AMS) receive an eInvoice; for the others the
+      invoice is fiscalized without an eInvoice (IR) and sent by e-mail.</li>
+    <li><strong>Fiscalization status</strong> on the invoice, with a retry after an error.</li>
+    <li><strong>Payments</strong> of fiscalized invoices are reported to the Tax Authority daily or at once, also partial
+      payments and corrections.</li>
+    <li><strong>Incoming eInvoices</strong> are fetched every 30 minutes and become draft vendor bills. They can be
+      rejected with a reason, and the rejection is reported.</li>
+    <li><strong>Never sent twice</strong>: after a lost connection the module first looks for the invoice in ePoslovanje.
+      If the number belongs to another invoice, nothing is sent and the message says what to correct.</li>
+    <li><strong>Your invoice layout</strong> (PDF) is embedded in the eInvoice; the signed XML and its PDF visualization
+      are archived in Odoo.</li>
+    <li><strong>Internal or external bookkeeping</strong>: with an external accounting service, payments, rejections and
+      vendor bills are switched off in Odoo, so nothing is reported twice.</li>
+  </ul>
+
+  <h2 class="mt-5">Send</h2>
+  <p>The right options are already selected for the customer.</p>
+  <img src="screenshot_send.png" class="img-fluid border rounded shadow-sm" alt="Send wizard with ePoslovanje selected"/>
+
+  <h2 class="mt-5">Status on the invoice</h2>
+  <p>Fiscalization, reported payments and the eInvoice in ePoslovanje, on the standard Croatian tab.</p>
+  <img src="screenshot_invoice.png" class="img-fluid border rounded shadow-sm" alt="Fiscalization and ePoslovanje status of an invoice"/>
+
+  <h2 class="mt-5">Incoming eInvoices</h2>
+  <p>Vendors &rarr; Incoming eInvoices, with the vendor bill made from each of them.</p>
+  <img src="screenshot_incoming.png" class="img-fluid border rounded shadow-sm" alt="Incoming eInvoices with their vendor bills"/>
+
+  <h2 class="mt-5">Settings</h2>
+  <p>Settings &rarr; Invoicing (Accounting) &rarr; ePoslovanje E-Invoicing: environment, API key and bookkeeping. Start
+    with the test environment.</p>
+  <img src="screenshot_settings.png" class="img-fluid border rounded shadow-sm" alt="ePoslovanje settings"/>
+
+  <h2 class="mt-5">What you need</h2>
+  <ul>
+    <li>An account at ePoslovanje.hr and its API key (a free test account is available at test.eposlovanje.hr).</li>
+    <li>The Croatian localization of Odoo 19 with the standard module <code>l10n_hr_edi</code> (installed
+      automatically).</li>
+  </ul>
+
+  <h2 class="mt-5">Tested, and not included</h2>
+  <ul>
+    <li>Confirmed in production: sending, delivery and fiscalization of an eInvoice.</li>
+    <li>Covered by automated tests, not yet confirmed in production: draft vendor bills from incoming
+      eInvoices, payment reporting, rejections and invoices fiscalized without an eInvoice (IR).</li>
+    <li>Not tested: several companies in one database, issuers outside the VAT system.</li>
+    <li>Not included: invoices to private persons (B2C, Fiscalization 1.0) and bank transactions of ePoslovanje.</li>
+  </ul>
+
+  <hr class="mt-5"/>
+  <p class="text-muted small">
+    By <a href="https://kalamiri.hr">Kalamiri d.o.o.</a> &middot; Support: <a href="mailto:info@kalamiri.com">info@kalamiri.com</a> &middot;
+    License AGPL-3. Not an official Odoo localization; not affiliated with Odoo S.A. or ePoslovanje.hr.
+  </p>
+</section>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_uom_tree_view_eposlovanje" model="ir.ui.view">
+        <field name="name">uom.uom.list.eposlovanje.unece</field>
+        <field name="model">uom.uom</field>
+        <field name="inherit_id" ref="uom.product_uom_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='relative_uom_id']" position="after">
+                <field name="eposlovanje_unece_code" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_uom_form_view_eposlovanje" model="ir.ui.view">
+        <field name="name">uom.uom.form.eposlovanje.unece</field>
+        <field name="model">uom.uom</field>
+        <field name="inherit_id" ref="uom.product_uom_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='relative_factor']" position="after">
+                <field name="eposlovanje_unece_code" placeholder="e.g. XPK"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

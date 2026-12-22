@@ -10,5 +10,17 @@
       "Special sales from pricelist rules",
       "Public links, archive and webhook"
     ]
+  },
+  "l10n_hr_edi_eposlovanje": {
+    "title": "ePoslovanje E-Invoicing",
+    "subtitle": "Croatia · Fiscalization 2.0",
+    "glyph": "einvoice",
+    "accent": "#23c7b4",
+    "points": [
+      "Standard Send button: eInvoice or IR",
+      "Fiscalization and payment reporting",
+      "Incoming eInvoices as vendor bills",
+      "Archive of the signed XML and PDF"
+    ]
   }
 }

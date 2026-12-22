@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_eposlovanje" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.eposlovanje</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <!-- Before Peppol: with Fiscalization 1.0 (l10n_hr_cis) in the first row of the block. -->
+            <xpath expr="//block[@id='peppol']/*[@id='account_peppol']" position="before">
+                <setting id="eposlovanje_einvoicing" string="ePoslovanje E-Invoicing"
+                         company_dependent="1"
+                         help="Send and receive Croatian eInvoices (Fiscalization 2.0) through ePoslovanje. Invoices are sent with the standard Send button.">
+                    <field name="eposlovanje_enabled"/>
+                    <div class="content-group" invisible="not eposlovanje_enabled">
+                        <div class="row mt16">
+                            <label for="eposlovanje_environment" class="col-lg-4 o_light_label"/>
+                            <field name="eposlovanje_environment"/>
+                        </div>
+                        <div class="row mt8" groups="base.group_system">
+                            <label for="eposlovanje_api_key" class="col-lg-4 o_light_label"/>
+                            <field name="eposlovanje_api_key" password="True"/>
+                        </div>
+                        <div class="row mt8">
+                            <label for="eposlovanje_embed_pdf" class="col-lg-4 o_light_label"/>
+                            <field name="eposlovanje_embed_pdf"/>
+                        </div>
+                        <div class="row mt8">
+                            <label for="eposlovanje_bookkeeping" class="col-lg-4 o_light_label"/>
+                            <field name="eposlovanje_bookkeeping" widget="radio"/>
+                        </div>
+                        <div class="mt16 d-flex flex-wrap gap-2">
+                            <button name="action_eposlovanje_test_connection" type="object"
+                                    string="Test connection" class="btn btn-secondary"/>
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

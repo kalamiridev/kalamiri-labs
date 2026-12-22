@@ -4,7 +4,7 @@
 
 spec.json: {"url": "https://odoo.example.com", "login": "...", "password_file": "...", "width": 1280,
             "shots": [{"module": "l10n_hr_price_list", "file": "screenshot_premises.png", "path": "/odoo/...",
-                       "script": "optional JavaScript run before the shot", "height": 800}]}
+                       "script": "optional JavaScript run before the shot", "script_wait": 1.5, "height": 800}]}
 Each shot is saved in <module>/static/description/. Needs Microsoft Edge and websocket-client.
 """
 import base64
@@ -38,7 +38,7 @@ def main():
             time.sleep(shot.get("wait", 5))
             if shot.get("script"):
                 browser.call("Runtime.evaluate", expression=shot["script"])
-                time.sleep(1.5)
+                time.sleep(shot.get("script_wait", 1.5))
             out = ADDONS / shot["module"] / "static" / "description" / shot["file"]
             data = browser.call("Page.captureScreenshot", format="png", clip={"x": 0, "y": 0, "width": width, "height": height, "scale": 1})
             out.write_bytes(base64.b64decode(data["data"]))
