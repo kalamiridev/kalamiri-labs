@@ -25,7 +25,8 @@ in Croatian with setup and usage. License: AGPL-3.
 
 **To install the modules**, use the released versions in
 **[odoo-croatia](https://github.com/kalamiridev/odoo-croatia)** (branch `19.0`) or the
-[Odoo Apps Store](https://apps.odoo.com/apps/modules/19.0/l10n_hr_price_list). This folder is
+Odoo Apps Store ([ePoslovanje E-Invoicing](https://apps.odoo.com/apps/modules/19.0/l10n_hr_edi_eposlovanje),
+[Public Price List for Consumers](https://apps.odoo.com/apps/modules/19.0/l10n_hr_price_list)). This folder is
 where they are developed; release tools are in [`odoo/tools`](./odoo/tools/).
 
 | Module | Description |
